@@ -1,0 +1,172 @@
+{
+  "format": 2,
+  "id": "the-red-cup-v1",
+  "title": "The Red Cup",
+  "description": "A cup tips over. What is in it?",
+  "version": 1,
+  "cover": "stories/adventures/v1/family-red-hen.webp",
+  "castLabel": "Anna, Sarah & Leah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/family-red-hen.webp",
+    "alt": "A cup tips over. What is in it?"
+  },
+  "notice": "A make-believe family mystery with Anna, Sarah and Leah. Read and choose, or listen together.",
+  "focusWords": [
+    "cup",
+    "bug",
+    "lid",
+    "tip",
+    "mat"
+  ],
+  "script": "story 2\nvariable lid = false hidden\nscene family-red-hen\nshow Anna curious left\nshow Sarah curious right\nshow Leah neutral center\ncamera wide cut\nI: Anna sets a red cup on a mat.\nSarah [happy]: Tea for my doll!\nI: Tip! The cup falls over.\nSarah [curious]: Who did it?\nAnna [curious]: A lid is here. A mat, too.\nchoice look\noption lid \"Look by the lid.\" -> lid ; lid = true\noption mat \"Look on the mat.\" -> mat\nlabel lid\nreact Anna point\nAnna [curious]: No one by the lid.\nSarah [curious]: Just us?\ngoto clue\nlabel mat\nreact Sarah crouch\nSarah [curious]: No one on the mat.\nAnna [curious]: Not a cat?\ngoto clue\nlabel clue\nI: A buzz comes out of the cup.\nAnna [curious]: Let us ask Mama.\nSarah [curious]: Mama! A buzz!\nI: Mama sees a bee in the cup.\nchoice room\noption back \"Go to Mama.\" -> back\noption wait \"Wait here.\" -> wait\nlabel back\nI: We go to Mama, away from the cup.\nAnna [happy]: Room for the bee.\ngoto out\nlabel wait\nI: We wait far from the cup.\nSarah [curious]: Can it get out?\ngoto out\nlabel out\nI: The bee flies out. Buzz! Off it goes.\nAnna [happy]: The bee made it tip!\ncamera listener Sarah cut\nAnna [happy]: No one was bad.\nSarah [happy]: Just a bug in a cup.\ncamera wide cut\nchoice tea\noption wash \"Wash the cup.\" -> wash\noption new \"Get a new cup.\" -> new\nlabel wash\nI: Mama helps us wash the cup.\nSarah [happy]: Tea for my doll at last!\ngoto last\nlabel new\nI: Mama gets a new cup.\nSarah [happy]: A cup for my doll. Tea at last!\ngoto last\nlabel last\nif lid == true -> lidend else matend\nlabel lidend\nAnna [happy]: A lid on our cup now!\ngoto done\nlabel matend\nSarah [happy]: Just us on the mat now!\ngoto done\nlabel done\nI: Leah waves bye to the bee.\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      },
+      "Leah": {
+        "name": "Leah",
+        "expressions": {
+          "neutral": {
+            "src": "stories/adventures/v1/leah-baby-neutral.svg"
+          },
+          "happy": {
+            "src": "stories/adventures/v1/leah-baby-happy.svg"
+          },
+          "curious": {
+            "src": "stories/adventures/v1/leah-baby-curious.svg"
+          },
+          "sad": {
+            "src": "stories/adventures/v1/leah-baby-sad.svg"
+          },
+          "proud": {
+            "src": "stories/adventures/v1/leah-baby-proud.svg"
+          }
+        },
+        "provenance": "Original storybook illustration of a seated one-year-old; no photograph used."
+      }
+    },
+    "backgrounds": {
+      "family-red-hen": {
+        "src": "stories/adventures/v1/family-red-hen.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "cup": "stories/adventures/v1/audio/family-edge-v1/6f535cbb5834d7b655cf.mp3",
+    "bug": "stories/adventures/v1/audio/family-edge-v1/1269afbe19431683581b.mp3",
+    "lid": "stories/adventures/v1/audio/family-edge-v1/fdb164ed0114ff39e447.mp3",
+    "tip": "stories/adventures/v1/audio/family-edge-v1/257d4ec81d83ba594ba5.mp3",
+    "mat": "stories/adventures/v1/audio/family-edge-v1/f03b5d3fbb69ddd077d4.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "Anna sets a red cup on a mat.": "stories/adventures/v1/audio/family-edge-v1/0f5f179d90171d783346.mp3",
+    "Tea for my doll!": "stories/adventures/v1/audio/family-edge-v1/95d7838d9ca2850d4624.mp3",
+    "Tip! The cup falls over.": "stories/adventures/v1/audio/family-edge-v1/9c0f4c93c2a1b2643376.mp3",
+    "Who did it?": "stories/adventures/v1/audio/family-edge-v1/420edcb885743cf8320f.mp3",
+    "A lid is here. A mat, too.": "stories/adventures/v1/audio/family-edge-v1/998c5288b1e486dbaead.mp3",
+    "No one by the lid.": "stories/adventures/v1/audio/family-edge-v1/3f432d1621a6dd097499.mp3",
+    "Just us?": "stories/adventures/v1/audio/family-edge-v1/abda43152745e8fb204f.mp3",
+    "No one on the mat.": "stories/adventures/v1/audio/family-edge-v1/86d42acac7011defa931.mp3",
+    "Not a cat?": "stories/adventures/v1/audio/family-edge-v1/484cd12053ac1cba4769.mp3",
+    "A buzz comes out of the cup.": "stories/adventures/v1/audio/family-edge-v1/9a04e5fd78f330a8012c.mp3",
+    "Let us ask Mama.": "stories/adventures/v1/audio/family-edge-v1/171d7fb4704e717b6d69.mp3",
+    "Mama! A buzz!": "stories/adventures/v1/audio/family-edge-v1/29726514ef767ccf609e.mp3",
+    "Mama sees a bee in the cup.": "stories/adventures/v1/audio/family-edge-v1/2cecef69e46f284c9024.mp3",
+    "We go to Mama, away from the cup.": "stories/adventures/v1/audio/family-edge-v1/0f1c23a4b6610808a0ab.mp3",
+    "Room for the bee.": "stories/adventures/v1/audio/family-edge-v1/ae66c2960e179e203cfe.mp3",
+    "We wait far from the cup.": "stories/adventures/v1/audio/family-edge-v1/9805b73e667c292b0d23.mp3",
+    "Can it get out?": "stories/adventures/v1/audio/family-edge-v1/ee1f0cf938c5076ec61a.mp3",
+    "The bee flies out. Buzz! Off it goes.": "stories/adventures/v1/audio/family-edge-v1/1f0003a2103f7447054e.mp3",
+    "The bee made it tip!": "stories/adventures/v1/audio/family-edge-v1/e4385560a502f4efc4df.mp3",
+    "No one was bad.": "stories/adventures/v1/audio/family-edge-v1/a31d5d71d4672c769a43.mp3",
+    "Just a bug in a cup.": "stories/adventures/v1/audio/family-edge-v1/6f26218fdd127d6352e5.mp3",
+    "Mama helps us wash the cup.": "stories/adventures/v1/audio/family-edge-v1/606508b05c5951835b3d.mp3",
+    "Tea for my doll at last!": "stories/adventures/v1/audio/family-edge-v1/d3b4e78de2060f41d72d.mp3",
+    "Mama gets a new cup.": "stories/adventures/v1/audio/family-edge-v1/21ff874eda98fc8c17fe.mp3",
+    "A cup for my doll. Tea at last!": "stories/adventures/v1/audio/family-edge-v1/dd260abbb9801e99f8b6.mp3",
+    "A lid on our cup now!": "stories/adventures/v1/audio/family-edge-v1/9d6d2c96a909594cef44.mp3",
+    "Just us on the mat now!": "stories/adventures/v1/audio/family-edge-v1/06bcd8c5acea54d7dfd0.mp3",
+    "Leah waves bye to the bee.": "stories/adventures/v1/audio/family-edge-v1/1f981cb21a8bd2317e7e.mp3",
+    "Look by the lid. Look on the mat.": "stories/adventures/v1/audio/family-edge-v1/cff2858c41febfba6e9f.mp3",
+    "Go to Mama. Wait here.": "stories/adventures/v1/audio/family-edge-v1/ae7b98331c46390278ae.mp3",
+    "Wash the cup. Get a new cup.": "stories/adventures/v1/audio/family-edge-v1/426860c7f3d9d5c37b76.mp3"
+  },
+  "dialogueAudio": {
+    "Sarah": {
+      "Tea for my doll!": "stories/adventures/v1/audio/family-edge-v1/95d7838d9ca2850d4624.mp3",
+      "Who did it?": "stories/adventures/v1/audio/family-edge-v1/420edcb885743cf8320f.mp3",
+      "Just us?": "stories/adventures/v1/audio/family-edge-v1/abda43152745e8fb204f.mp3",
+      "No one on the mat.": "stories/adventures/v1/audio/family-edge-v1/86d42acac7011defa931.mp3",
+      "Mama! A buzz!": "stories/adventures/v1/audio/family-edge-v1/29726514ef767ccf609e.mp3",
+      "Can it get out?": "stories/adventures/v1/audio/family-edge-v1/ee1f0cf938c5076ec61a.mp3",
+      "Just a bug in a cup.": "stories/adventures/v1/audio/family-edge-v1/6f26218fdd127d6352e5.mp3",
+      "Tea for my doll at last!": "stories/adventures/v1/audio/family-edge-v1/d3b4e78de2060f41d72d.mp3",
+      "A cup for my doll. Tea at last!": "stories/adventures/v1/audio/family-edge-v1/dd260abbb9801e99f8b6.mp3",
+      "Just us on the mat now!": "stories/adventures/v1/audio/family-edge-v1/06bcd8c5acea54d7dfd0.mp3"
+    },
+    "Anna": {
+      "A lid is here. A mat, too.": "stories/adventures/v1/audio/family-edge-v1/998c5288b1e486dbaead.mp3",
+      "No one by the lid.": "stories/adventures/v1/audio/family-edge-v1/3f432d1621a6dd097499.mp3",
+      "Not a cat?": "stories/adventures/v1/audio/family-edge-v1/484cd12053ac1cba4769.mp3",
+      "Let us ask Mama.": "stories/adventures/v1/audio/family-edge-v1/171d7fb4704e717b6d69.mp3",
+      "Room for the bee.": "stories/adventures/v1/audio/family-edge-v1/ae66c2960e179e203cfe.mp3",
+      "The bee made it tip!": "stories/adventures/v1/audio/family-edge-v1/e4385560a502f4efc4df.mp3",
+      "No one was bad.": "stories/adventures/v1/audio/family-edge-v1/a31d5d71d4672c769a43.mp3",
+      "A lid on our cup now!": "stories/adventures/v1/audio/family-edge-v1/9d6d2c96a909594cef44.mp3"
+    }
+  }
+}

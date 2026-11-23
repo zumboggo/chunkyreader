@@ -1,0 +1,31 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "A hat. No sock.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "A",
+      "offset": 1021660,
+      "duration": 1358750
+    },
+    {
+      "text": "hat",
+      "offset": 2516250,
+      "duration": 5027080
+    },
+    {
+      "text": "No",
+      "offset": 16983750,
+      "duration": 3260830
+    },
+    {
+      "text": "sock",
+      "offset": 20380410,
+      "duration": 5298750
+    }
+  ]
+}

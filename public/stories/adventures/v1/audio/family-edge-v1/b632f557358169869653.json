@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Tap, tap! It is here.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Tap",
+      "offset": 1043330,
+      "duration": 4212080
+    },
+    {
+      "text": "tap",
+      "offset": 8244580,
+      "duration": 4347910
+    },
+    {
+      "text": "It",
+      "offset": 22146660,
+      "duration": 1902080
+    },
+    {
+      "text": "is",
+      "offset": 24184580,
+      "duration": 2173750
+    },
+    {
+      "text": "here",
+      "offset": 26494580,
+      "duration": 4619580
+    }
+  ]
+}

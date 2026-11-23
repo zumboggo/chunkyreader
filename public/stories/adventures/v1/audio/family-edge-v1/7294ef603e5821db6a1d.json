@@ -1,0 +1,31 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Our book can wait.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Our",
+      "offset": 1032500,
+      "duration": 2581660
+    },
+    {
+      "text": "book",
+      "offset": 3750000,
+      "duration": 3396660
+    },
+    {
+      "text": "can",
+      "offset": 7282500,
+      "duration": 2581660
+    },
+    {
+      "text": "wait",
+      "offset": 10000000,
+      "duration": 4212080
+    }
+  ]
+}

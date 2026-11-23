@@ -1,0 +1,46 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Mama has a lap for the cat.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Mama",
+      "offset": 1043330,
+      "duration": 3668330
+    },
+    {
+      "text": "has",
+      "offset": 4847910,
+      "duration": 1902080
+    },
+    {
+      "text": "a",
+      "offset": 6885830,
+      "duration": 679160
+    },
+    {
+      "text": "lap",
+      "offset": 7701250,
+      "duration": 2853330
+    },
+    {
+      "text": "for",
+      "offset": 10690410,
+      "duration": 1358750
+    },
+    {
+      "text": "the",
+      "offset": 12184580,
+      "duration": 951250
+    },
+    {
+      "text": "cat",
+      "offset": 13271660,
+      "duration": 5706660
+    }
+  ]
+}

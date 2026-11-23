@@ -1,4 +1,7 @@
 export const ADVENTURES = [
+  {id:'the-red-sock-v1',title:'The Red Sock',description:'One red sock is gone. Can a cat help?',cover:'family-box-boat.webp'},
+  {id:'tap-tap-v1',title:'Tap, Tap!',description:'A tap at the door. Who can it be?',cover:'leah-toy-garden.webp'},
+  {id:'the-red-cup-v1',title:'The Red Cup',description:'A cup tips over. What is in it?',cover:'family-red-hen.webp'},
   {id:'the-box-boat-v1',title:'The Box Boat',description:'A box, a toy, and room for us all.',cover:'family-box-boat.webp'},
   {id:'the-red-hen-v1',title:'The Red Hen',description:'A shy hen needs a calm hello.',cover:'family-red-hen.webp'},
   {id:'a-tent-for-us-v1',title:'A Tent for Us',description:'A little tent. A big welcome for Leah.',cover:'family-tent.webp'},

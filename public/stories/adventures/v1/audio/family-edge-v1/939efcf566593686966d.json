@@ -1,0 +1,61 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "A hat in a bag. A cat on a bed.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "A",
+      "offset": 1021660,
+      "duration": 1358750
+    },
+    {
+      "text": "hat",
+      "offset": 2516250,
+      "duration": 4076250
+    },
+    {
+      "text": "in",
+      "offset": 6728330,
+      "duration": 1358750
+    },
+    {
+      "text": "a",
+      "offset": 8222910,
+      "duration": 815410
+    },
+    {
+      "text": "bag",
+      "offset": 9173750,
+      "duration": 4619580
+    },
+    {
+      "text": "A",
+      "offset": 23212080,
+      "duration": 1494580
+    },
+    {
+      "text": "cat",
+      "offset": 24842500,
+      "duration": 4076250
+    },
+    {
+      "text": "on",
+      "offset": 29054160,
+      "duration": 1630410
+    },
+    {
+      "text": "a",
+      "offset": 30820830,
+      "duration": 815410
+    },
+    {
+      "text": "bed",
+      "offset": 31771660,
+      "duration": 4076250
+    }
+  ]
+}

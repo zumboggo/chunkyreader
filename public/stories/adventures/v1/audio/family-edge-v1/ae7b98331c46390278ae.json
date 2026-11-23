@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Go to Mama. Wait here.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Go",
+      "offset": 1043330,
+      "duration": 1902080
+    },
+    {
+      "text": "to",
+      "offset": 3081660,
+      "duration": 1358750
+    },
+    {
+      "text": "Mama",
+      "offset": 4576250,
+      "duration": 5570830
+    },
+    {
+      "text": "Wait",
+      "offset": 19565410,
+      "duration": 2989160
+    },
+    {
+      "text": "here",
+      "offset": 22690410,
+      "duration": 4483750
+    }
+  ]
+}

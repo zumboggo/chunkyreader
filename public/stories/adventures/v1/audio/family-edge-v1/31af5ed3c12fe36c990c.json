@@ -1,0 +1,56 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Mama tips a cup into the dish. Sip, sip!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Mama",
+      "offset": 1043330,
+      "duration": 3940410
+    },
+    {
+      "text": "tips",
+      "offset": 5119580,
+      "duration": 2581660
+    },
+    {
+      "text": "a",
+      "offset": 7837080,
+      "duration": 679160
+    },
+    {
+      "text": "cup",
+      "offset": 8652080,
+      "duration": 2309580
+    },
+    {
+      "text": "into",
+      "offset": 11097910,
+      "duration": 1902080
+    },
+    {
+      "text": "the",
+      "offset": 13135830,
+      "duration": 1087080
+    },
+    {
+      "text": "dish",
+      "offset": 14358750,
+      "duration": 5570830
+    },
+    {
+      "text": "Sip",
+      "offset": 29347910,
+      "duration": 4483750
+    },
+    {
+      "text": "sip",
+      "offset": 35326250,
+      "duration": 4619580
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "A tap at the door. A hen in the sun!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "A",
+      "offset": 1032500,
+      "duration": 1494580
+    },
+    {
+      "text": "tap",
+      "offset": 2662910,
+      "duration": 4076250
+    },
+    {
+      "text": "at",
+      "offset": 6875000,
+      "duration": 1494580
+    },
+    {
+      "text": "the",
+      "offset": 8505410,
+      "duration": 1358750
+    },
+    {
+      "text": "door",
+      "offset": 10000000,
+      "duration": 4483750
+    },
+    {
+      "text": "A",
+      "offset": 23912910,
+      "duration": 1222910
+    },
+    {
+      "text": "hen",
+      "offset": 25271660,
+      "duration": 4076250
+    },
+    {
+      "text": "in",
+      "offset": 29483750,
+      "duration": 1494580
+    },
+    {
+      "text": "the",
+      "offset": 31114160,
+      "duration": 1087080
+    },
+    {
+      "text": "sun",
+      "offset": 32337080,
+      "duration": 5027080
+    }
+  ]
+}

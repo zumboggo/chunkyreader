@@ -1,0 +1,31 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "A nap for you.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "A",
+      "offset": 1043330,
+      "duration": 1087080
+    },
+    {
+      "text": "nap",
+      "offset": 2266250,
+      "duration": 4076250
+    },
+    {
+      "text": "for",
+      "offset": 6478330,
+      "duration": 2717500
+    },
+    {
+      "text": "you",
+      "offset": 9331660,
+      "duration": 3125000
+    }
+  ]
+}

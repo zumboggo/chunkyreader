@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Tea for my doll at last!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Tea",
+      "offset": 1043330,
+      "duration": 3125000
+    },
+    {
+      "text": "for",
+      "offset": 4304160,
+      "duration": 1902080
+    },
+    {
+      "text": "my",
+      "offset": 6342500,
+      "duration": 2037910
+    },
+    {
+      "text": "doll",
+      "offset": 8516250,
+      "duration": 3668330
+    },
+    {
+      "text": "at",
+      "offset": 12320830,
+      "duration": 1630410
+    },
+    {
+      "text": "last",
+      "offset": 14087080,
+      "duration": 5978330
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "My sock!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "My",
+      "offset": 1043330,
+      "duration": 2853330
+    },
+    {
+      "text": "sock",
+      "offset": 4032500,
+      "duration": 5570830
+    }
+  ]
+}

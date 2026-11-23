@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "No tap in the pot.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "No",
+      "offset": 1043330,
+      "duration": 3396660
+    },
+    {
+      "text": "tap",
+      "offset": 4576250,
+      "duration": 3940410
+    },
+    {
+      "text": "in",
+      "offset": 8652080,
+      "duration": 1222910
+    },
+    {
+      "text": "the",
+      "offset": 10010830,
+      "duration": 1087080
+    },
+    {
+      "text": "pot",
+      "offset": 11233750,
+      "duration": 4755410
+    }
+  ]
+}

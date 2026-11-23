@@ -1,0 +1,56 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "A red sock! The cat had a soft bed.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "A",
+      "offset": 1043330,
+      "duration": 1222910
+    },
+    {
+      "text": "red",
+      "offset": 2402080,
+      "duration": 2853330
+    },
+    {
+      "text": "sock",
+      "offset": 5391250,
+      "duration": 5570830
+    },
+    {
+      "text": "The",
+      "offset": 20380410,
+      "duration": 1494580
+    },
+    {
+      "text": "cat",
+      "offset": 22010830,
+      "duration": 3396660
+    },
+    {
+      "text": "had",
+      "offset": 25543330,
+      "duration": 1766250
+    },
+    {
+      "text": "a",
+      "offset": 27445830,
+      "duration": 543330
+    },
+    {
+      "text": "soft",
+      "offset": 28125000,
+      "duration": 4076250
+    },
+    {
+      "text": "bed",
+      "offset": 32337080,
+      "duration": 4212080
+    }
+  ]
+}

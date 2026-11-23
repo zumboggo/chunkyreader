@@ -1,0 +1,31 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "She needs a sip.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "She",
+      "offset": 1043330,
+      "duration": 2717500
+    },
+    {
+      "text": "needs",
+      "offset": 3896660,
+      "duration": 3804160
+    },
+    {
+      "text": "a",
+      "offset": 7837080,
+      "duration": 815410
+    },
+    {
+      "text": "sip",
+      "offset": 8787910,
+      "duration": 4483750
+    }
+  ]
+}

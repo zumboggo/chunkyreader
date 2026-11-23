@@ -1,0 +1,169 @@
+{
+  "format": 2,
+  "id": "tap-tap-v1",
+  "title": "Tap, Tap!",
+  "description": "A tap at the door. Who can it be?",
+  "version": 1,
+  "cover": "stories/adventures/v1/leah-toy-garden.webp",
+  "castLabel": "Anna, Sarah & Leah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/leah-toy-garden.webp",
+    "alt": "A tap at the door. Who can it be?"
+  },
+  "notice": "A make-believe family mystery with Anna, Sarah and Leah. Read and choose, or listen together.",
+  "focusWords": [
+    "tap",
+    "hen",
+    "door",
+    "pot",
+    "sun"
+  ],
+  "script": "story 2\nvariable pot = false hidden\nscene leah-toy-garden\nshow Anna curious left\nshow Sarah curious right\nshow Leah neutral center\ncamera wide cut\nI: Anna has a book. Tap, tap!\nAnna [curious]: I hear a tap.\nSarah [curious]: A tap at the door!\nAnna [curious]: A pot is by it, too.\nchoice hear\noption door \"By the door.\" -> door\noption pot \"By the pot.\" -> pot ; pot = true\nlabel door\nreact Sarah point\nSarah [curious]: Tap, tap! It is here.\nAnna [curious]: Who is there?\ngoto clue\nlabel pot\nreact Anna crouch\nAnna [curious]: No tap in the pot.\nSarah [curious]: It is at the door!\ngoto clue\nlabel clue\nI: A red head bobs up.\nSarah [curious]: A hen?\nAnna [curious]: Mama can help us see.\nchoice see\noption ask \"Ask Mama.\" -> ask\noption wave \"Wave to Mama.\" -> wave\nlabel ask\nAnna [happy]: Mama, who is there?\nI: Mama opens the door a bit.\ngoto hen\nlabel wave\nreact Sarah wave\nSarah [happy]: Mama! Come see!\nI: Mama comes to the door.\ngoto hen\nlabel hen\nI: A hen taps the door with her beak.\nSarah [happy]: It is a hen!\nI: A dish by the hen is dry.\nAnna [curious]: She needs a sip.\ncamera listener Anna cut\nSarah [happy]: Our book can wait.\nAnna [happy]: Yes. A sip for her.\ncamera wide cut\nchoice help\noption dish \"Get her dish.\" -> dish\noption cup \"Get a cup.\" -> cup\nlabel dish\nI: Mama fills the dish. The hen has a sip.\ngoto last\nlabel cup\nI: Mama tips a cup into the dish. Sip, sip!\ngoto last\nlabel last\nif pot == true -> potend else doorend\nlabel potend\nAnna [happy]: No tap in the pot. A hen at the door!\ngoto done\nlabel doorend\nSarah [happy]: A tap at the door. A hen in the sun!\ngoto done\nlabel done\nI: Anna reads by the hen. Leah waves.\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      },
+      "Leah": {
+        "name": "Leah",
+        "expressions": {
+          "neutral": {
+            "src": "stories/adventures/v1/leah-baby-neutral.svg"
+          },
+          "happy": {
+            "src": "stories/adventures/v1/leah-baby-happy.svg"
+          },
+          "curious": {
+            "src": "stories/adventures/v1/leah-baby-curious.svg"
+          },
+          "sad": {
+            "src": "stories/adventures/v1/leah-baby-sad.svg"
+          },
+          "proud": {
+            "src": "stories/adventures/v1/leah-baby-proud.svg"
+          }
+        },
+        "provenance": "Original storybook illustration of a seated one-year-old; no photograph used."
+      }
+    },
+    "backgrounds": {
+      "leah-toy-garden": {
+        "src": "stories/adventures/v1/leah-toy-garden.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "tap": "stories/adventures/v1/audio/family-edge-v1/2c8fb095e962c60aa242.mp3",
+    "hen": "stories/adventures/v1/audio/family-edge-v1/c0dd4d80792ab7d113d7.mp3",
+    "door": "stories/adventures/v1/audio/family-edge-v1/c48436eb1fd6db9bc01a.mp3",
+    "pot": "stories/adventures/v1/audio/family-edge-v1/2af0e1678d4671c31e97.mp3",
+    "sun": "stories/adventures/v1/audio/family-edge-v1/2dc2df7caa1a017e8a61.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "Anna has a book. Tap, tap!": "stories/adventures/v1/audio/family-edge-v1/c8d4dac2ab73c831ed99.mp3",
+    "I hear a tap.": "stories/adventures/v1/audio/family-edge-v1/3620a80c479e43872009.mp3",
+    "A tap at the door!": "stories/adventures/v1/audio/family-edge-v1/f99e6132fdf7ac30c174.mp3",
+    "A pot is by it, too.": "stories/adventures/v1/audio/family-edge-v1/54400f48dbe686d918ec.mp3",
+    "Tap, tap! It is here.": "stories/adventures/v1/audio/family-edge-v1/b632f557358169869653.mp3",
+    "Who is there?": "stories/adventures/v1/audio/family-edge-v1/9f34a2dcabc4b5989a5e.mp3",
+    "No tap in the pot.": "stories/adventures/v1/audio/family-edge-v1/11cb6f4fd12214fb779d.mp3",
+    "It is at the door!": "stories/adventures/v1/audio/family-edge-v1/84b29de3df1ec2428042.mp3",
+    "A red head bobs up.": "stories/adventures/v1/audio/family-edge-v1/e7a2c750664eb74a7ff2.mp3",
+    "A hen?": "stories/adventures/v1/audio/family-edge-v1/1a6de1dbc0a642b0ecfd.mp3",
+    "Mama can help us see.": "stories/adventures/v1/audio/family-edge-v1/cd9f5df6f0c507988b40.mp3",
+    "Mama, who is there?": "stories/adventures/v1/audio/family-edge-v1/8e9fd085fc9f4cfcfaeb.mp3",
+    "Mama opens the door a bit.": "stories/adventures/v1/audio/family-edge-v1/d0ec2a51284755c50a71.mp3",
+    "Mama! Come see!": "stories/adventures/v1/audio/family-edge-v1/03a7dd083793d3f12df8.mp3",
+    "Mama comes to the door.": "stories/adventures/v1/audio/family-edge-v1/a87aa12ba814bc432a8b.mp3",
+    "A hen taps the door with her beak.": "stories/adventures/v1/audio/family-edge-v1/90fb5e10728898a0ffae.mp3",
+    "It is a hen!": "stories/adventures/v1/audio/family-edge-v1/307a50c92efa90ef487b.mp3",
+    "A dish by the hen is dry.": "stories/adventures/v1/audio/family-edge-v1/e3e051c91ff578c77c2f.mp3",
+    "She needs a sip.": "stories/adventures/v1/audio/family-edge-v1/4c39777d283a5b4e5256.mp3",
+    "Our book can wait.": "stories/adventures/v1/audio/family-edge-v1/7294ef603e5821db6a1d.mp3",
+    "Yes. A sip for her.": "stories/adventures/v1/audio/family-edge-v1/f860f6ef4337bb0610b8.mp3",
+    "Mama fills the dish. The hen has a sip.": "stories/adventures/v1/audio/family-edge-v1/53b11b8eb506ed640dbd.mp3",
+    "Mama tips a cup into the dish. Sip, sip!": "stories/adventures/v1/audio/family-edge-v1/31af5ed3c12fe36c990c.mp3",
+    "No tap in the pot. A hen at the door!": "stories/adventures/v1/audio/family-edge-v1/59a83f3f3284afb69736.mp3",
+    "A tap at the door. A hen in the sun!": "stories/adventures/v1/audio/family-edge-v1/22ed04a49cead45c1576.mp3",
+    "Anna reads by the hen. Leah waves.": "stories/adventures/v1/audio/family-edge-v1/d17f9718677a8725f261.mp3",
+    "By the door. By the pot.": "stories/adventures/v1/audio/family-edge-v1/4e43c73cf74e5e221ab4.mp3",
+    "Ask Mama. Wave to Mama.": "stories/adventures/v1/audio/family-edge-v1/8070a60566f2b6fb654e.mp3",
+    "Get her dish. Get a cup.": "stories/adventures/v1/audio/family-edge-v1/1f3e6e3683d52174e510.mp3"
+  },
+  "dialogueAudio": {
+    "Anna": {
+      "I hear a tap.": "stories/adventures/v1/audio/family-edge-v1/3620a80c479e43872009.mp3",
+      "A pot is by it, too.": "stories/adventures/v1/audio/family-edge-v1/54400f48dbe686d918ec.mp3",
+      "Who is there?": "stories/adventures/v1/audio/family-edge-v1/9f34a2dcabc4b5989a5e.mp3",
+      "No tap in the pot.": "stories/adventures/v1/audio/family-edge-v1/11cb6f4fd12214fb779d.mp3",
+      "Mama can help us see.": "stories/adventures/v1/audio/family-edge-v1/cd9f5df6f0c507988b40.mp3",
+      "Mama, who is there?": "stories/adventures/v1/audio/family-edge-v1/8e9fd085fc9f4cfcfaeb.mp3",
+      "She needs a sip.": "stories/adventures/v1/audio/family-edge-v1/4c39777d283a5b4e5256.mp3",
+      "Yes. A sip for her.": "stories/adventures/v1/audio/family-edge-v1/f860f6ef4337bb0610b8.mp3",
+      "No tap in the pot. A hen at the door!": "stories/adventures/v1/audio/family-edge-v1/59a83f3f3284afb69736.mp3"
+    },
+    "Sarah": {
+      "A tap at the door!": "stories/adventures/v1/audio/family-edge-v1/f99e6132fdf7ac30c174.mp3",
+      "Tap, tap! It is here.": "stories/adventures/v1/audio/family-edge-v1/b632f557358169869653.mp3",
+      "It is at the door!": "stories/adventures/v1/audio/family-edge-v1/84b29de3df1ec2428042.mp3",
+      "A hen?": "stories/adventures/v1/audio/family-edge-v1/1a6de1dbc0a642b0ecfd.mp3",
+      "Mama! Come see!": "stories/adventures/v1/audio/family-edge-v1/03a7dd083793d3f12df8.mp3",
+      "It is a hen!": "stories/adventures/v1/audio/family-edge-v1/307a50c92efa90ef487b.mp3",
+      "Our book can wait.": "stories/adventures/v1/audio/family-edge-v1/7294ef603e5821db6a1d.mp3",
+      "A tap at the door. A hen in the sun!": "stories/adventures/v1/audio/family-edge-v1/22ed04a49cead45c1576.mp3"
+    }
+  }
+}

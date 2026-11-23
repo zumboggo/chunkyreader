@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Sarah has one red sock.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Sarah",
+      "offset": 1043330,
+      "duration": 3940410
+    },
+    {
+      "text": "has",
+      "offset": 5119580,
+      "duration": 2173750
+    },
+    {
+      "text": "one",
+      "offset": 7429160,
+      "duration": 2309580
+    },
+    {
+      "text": "red",
+      "offset": 9875000,
+      "duration": 2173750
+    },
+    {
+      "text": "sock",
+      "offset": 12184580,
+      "duration": 5434580
+    }
+  ]
+}

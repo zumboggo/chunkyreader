@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Mama comes to the door.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Mama",
+      "offset": 1043330,
+      "duration": 4076250
+    },
+    {
+      "text": "comes",
+      "offset": 5255410,
+      "duration": 2989160
+    },
+    {
+      "text": "to",
+      "offset": 8380410,
+      "duration": 951250
+    },
+    {
+      "text": "the",
+      "offset": 9467500,
+      "duration": 1087080
+    },
+    {
+      "text": "door",
+      "offset": 10690410,
+      "duration": 4619580
+    }
+  ]
+}

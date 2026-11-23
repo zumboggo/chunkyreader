@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Mama opens the door a bit.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Mama",
+      "offset": 1043330,
+      "duration": 4483750
+    },
+    {
+      "text": "opens",
+      "offset": 5662910,
+      "duration": 3532500
+    },
+    {
+      "text": "the",
+      "offset": 9331660,
+      "duration": 1087080
+    },
+    {
+      "text": "door",
+      "offset": 10554160,
+      "duration": 2309580
+    },
+    {
+      "text": "a",
+      "offset": 13000000,
+      "duration": 543330
+    },
+    {
+      "text": "bit",
+      "offset": 13679160,
+      "duration": 4347910
+    }
+  ]
+}

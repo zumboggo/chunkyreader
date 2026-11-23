@@ -1,0 +1,26 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "I need two.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "I",
+      "offset": 1032500,
+      "duration": 1494580
+    },
+    {
+      "text": "need",
+      "offset": 2662910,
+      "duration": 4076250
+    },
+    {
+      "text": "two",
+      "offset": 6875000,
+      "duration": 4076250
+    }
+  ]
+}

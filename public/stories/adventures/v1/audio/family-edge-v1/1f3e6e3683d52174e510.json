@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Get her dish. Get a cup.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Get",
+      "offset": 1043330,
+      "duration": 1902080
+    },
+    {
+      "text": "her",
+      "offset": 3081660,
+      "duration": 1766250
+    },
+    {
+      "text": "dish",
+      "offset": 4983750,
+      "duration": 5706660
+    },
+    {
+      "text": "Get",
+      "offset": 20108750,
+      "duration": 1902080
+    },
+    {
+      "text": "a",
+      "offset": 22146660,
+      "duration": 679160
+    },
+    {
+      "text": "cup",
+      "offset": 22962080,
+      "duration": 4891250
+    }
+  ]
+}

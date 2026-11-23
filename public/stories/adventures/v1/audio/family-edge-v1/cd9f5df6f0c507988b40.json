@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Mama can help us see.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Mama",
+      "offset": 1043330,
+      "duration": 4755410
+    },
+    {
+      "text": "can",
+      "offset": 5934580,
+      "duration": 2037910
+    },
+    {
+      "text": "help",
+      "offset": 8108750,
+      "duration": 2853330
+    },
+    {
+      "text": "us",
+      "offset": 11097910,
+      "duration": 2173750
+    },
+    {
+      "text": "see",
+      "offset": 13407500,
+      "duration": 3940410
+    }
+  ]
+}

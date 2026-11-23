@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "No one by the lid.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "No",
+      "offset": 1043330,
+      "duration": 3125000
+    },
+    {
+      "text": "one",
+      "offset": 4304160,
+      "duration": 2445830
+    },
+    {
+      "text": "by",
+      "offset": 6885830,
+      "duration": 2037910
+    },
+    {
+      "text": "the",
+      "offset": 9059580,
+      "duration": 1494580
+    },
+    {
+      "text": "lid",
+      "offset": 10690410,
+      "duration": 4212080
+    }
+  ]
+}

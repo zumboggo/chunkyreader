@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "The bee flies out. Buzz! Off it goes.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "The",
+      "offset": 1043330,
+      "duration": 1358750
+    },
+    {
+      "text": "bee",
+      "offset": 2537910,
+      "duration": 1630410
+    },
+    {
+      "text": "flies",
+      "offset": 4304160,
+      "duration": 4076250
+    },
+    {
+      "text": "out",
+      "offset": 8516250,
+      "duration": 4347910
+    },
+    {
+      "text": "Buzz",
+      "offset": 22282500,
+      "duration": 5978330
+    },
+    {
+      "text": "Off",
+      "offset": 37635830,
+      "duration": 2309580
+    },
+    {
+      "text": "it",
+      "offset": 40081660,
+      "duration": 1222910
+    },
+    {
+      "text": "goes",
+      "offset": 41440410,
+      "duration": 5706660
+    }
+  ]
+}

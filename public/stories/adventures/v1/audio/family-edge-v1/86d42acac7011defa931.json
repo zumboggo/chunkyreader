@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "No one on the mat.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "No",
+      "offset": 1043330,
+      "duration": 2989160
+    },
+    {
+      "text": "one",
+      "offset": 4168330,
+      "duration": 2309580
+    },
+    {
+      "text": "on",
+      "offset": 6614160,
+      "duration": 1494580
+    },
+    {
+      "text": "the",
+      "offset": 8244580,
+      "duration": 679160
+    },
+    {
+      "text": "mat",
+      "offset": 9059580,
+      "duration": 4483750
+    }
+  ]
+}

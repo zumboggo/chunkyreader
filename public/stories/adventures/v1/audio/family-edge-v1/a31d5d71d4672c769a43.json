@@ -1,0 +1,31 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "No one was bad.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "No",
+      "offset": 1043330,
+      "duration": 3125000
+    },
+    {
+      "text": "one",
+      "offset": 4304160,
+      "duration": 2581660
+    },
+    {
+      "text": "was",
+      "offset": 7021660,
+      "duration": 1902080
+    },
+    {
+      "text": "bad",
+      "offset": 9059580,
+      "duration": 4483750
+    }
+  ]
+}

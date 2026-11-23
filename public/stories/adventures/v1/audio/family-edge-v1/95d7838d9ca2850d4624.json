@@ -1,0 +1,31 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Tea for my doll!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Tea",
+      "offset": 1043330,
+      "duration": 3260830
+    },
+    {
+      "text": "for",
+      "offset": 4440410,
+      "duration": 2173750
+    },
+    {
+      "text": "my",
+      "offset": 6750000,
+      "duration": 2037910
+    },
+    {
+      "text": "doll",
+      "offset": 8923750,
+      "duration": 5027080
+    }
+  ]
+}

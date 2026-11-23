@@ -1,0 +1,31 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "The cat rolls over.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "The",
+      "offset": 1043330,
+      "duration": 1630410
+    },
+    {
+      "text": "cat",
+      "offset": 2809580,
+      "duration": 3260830
+    },
+    {
+      "text": "rolls",
+      "offset": 6206660,
+      "duration": 2989160
+    },
+    {
+      "text": "over",
+      "offset": 9331660,
+      "duration": 4619580
+    }
+  ]
+}

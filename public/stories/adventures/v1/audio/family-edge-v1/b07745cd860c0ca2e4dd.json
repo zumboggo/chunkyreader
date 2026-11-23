@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "No sock on the rug now!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "No",
+      "offset": 1043330,
+      "duration": 3396660
+    },
+    {
+      "text": "sock",
+      "offset": 4576250,
+      "duration": 4483750
+    },
+    {
+      "text": "on",
+      "offset": 9195830,
+      "duration": 1222910
+    },
+    {
+      "text": "the",
+      "offset": 10554160,
+      "duration": 1087080
+    },
+    {
+      "text": "rug",
+      "offset": 11777080,
+      "duration": 3532500
+    },
+    {
+      "text": "now",
+      "offset": 15445830,
+      "duration": 4076250
+    }
+  ]
+}

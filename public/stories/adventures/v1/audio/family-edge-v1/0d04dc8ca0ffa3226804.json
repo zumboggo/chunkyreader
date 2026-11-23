@@ -1,0 +1,46 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Call the cat. Sit by the cat.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Call",
+      "offset": 1043330,
+      "duration": 2445830
+    },
+    {
+      "text": "the",
+      "offset": 3625000,
+      "duration": 1087080
+    },
+    {
+      "text": "cat",
+      "offset": 4847910,
+      "duration": 5978330
+    },
+    {
+      "text": "Sit",
+      "offset": 20244580,
+      "duration": 2853330
+    },
+    {
+      "text": "by",
+      "offset": 23233750,
+      "duration": 1358750
+    },
+    {
+      "text": "the",
+      "offset": 24728330,
+      "duration": 1222910
+    },
+    {
+      "text": "cat",
+      "offset": 26087080,
+      "duration": 5978330
+    }
+  ]
+}

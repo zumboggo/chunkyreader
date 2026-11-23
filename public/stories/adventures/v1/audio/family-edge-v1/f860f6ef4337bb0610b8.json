@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Yes. A sip for her.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Yes",
+      "offset": 1043330,
+      "duration": 5706660
+    },
+    {
+      "text": "A",
+      "offset": 16010830,
+      "duration": 1358750
+    },
+    {
+      "text": "sip",
+      "offset": 17505410,
+      "duration": 3668330
+    },
+    {
+      "text": "for",
+      "offset": 21309580,
+      "duration": 2581660
+    },
+    {
+      "text": "her",
+      "offset": 24027080,
+      "duration": 3260830
+    }
+  ]
+}
