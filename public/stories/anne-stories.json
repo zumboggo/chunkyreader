@@ -1,5 +1,308 @@
 [
   {
+    "id": "in-the-box-v1",
+    "title": "In the Box",
+    "series": "Little Words, Big Giggles",
+    "readingLevel": "repetitive beginner",
+    "description": "A toy, a toy, one more toy… and a furry surprise.",
+    "coverImage": "stories/anne/images/repeat-readers-v1/in-the-box-v1-1.webp",
+    "sourceType": "manual",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Here is a box.\nIt is a big box.",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-1.webp",
+        "altText": "Anna and Sarah show an empty open cardboard box.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 1: Anna and Sarah show an empty open cardboard box.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-1.mp3"
+      },
+      {
+        "pageNumber": 2,
+        "text": "Put in the red ball.\nIn it goes.",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-2.webp",
+        "altText": "Sarah puts a red ball into the box.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 2: Sarah puts a red ball into the box.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-2.mp3"
+      },
+      {
+        "pageNumber": 3,
+        "text": "Put in the toy bus.\nIn it goes.",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-3.webp",
+        "altText": "Anna adds a blue toy bus.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 3: Anna adds a blue toy bus.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-3.mp3"
+      },
+      {
+        "pageNumber": 4,
+        "text": "Put in the doll.\nIn it goes.",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-4.webp",
+        "altText": "Sarah adds a rag doll.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 4: Sarah adds a rag doll.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-4.mp3"
+      },
+      {
+        "pageNumber": 5,
+        "text": "Put in the book.\nIn it goes.",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-5.webp",
+        "altText": "Anna adds a green book.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 5: Anna adds a green book.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-5.mp3"
+      },
+      {
+        "pageNumber": 6,
+        "text": "Put in the sock.\nIn it goes.",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-6.webp",
+        "altText": "Sarah adds a yellow sock.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 6: Sarah adds a yellow sock.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-6.mp3"
+      },
+      {
+        "pageNumber": 7,
+        "text": "Put in the hat.\nIn it goes.",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-7.webp",
+        "altText": "Anna adds a red hat.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 7: Anna adds a red hat.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-7.mp3"
+      },
+      {
+        "pageNumber": 8,
+        "text": "Put in the toy pig.\nIn it goes.",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-8.webp",
+        "altText": "Sarah adds a pink toy pig.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 8: Sarah adds a pink toy pig.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-8.mp3"
+      },
+      {
+        "pageNumber": 9,
+        "text": "Look in the box.\nIs that all?",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-9.webp",
+        "altText": "The sisters look at the full box, thinking they have finished.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 9: The sisters look at the full box, thinking they have finished.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-9.mp3"
+      },
+      {
+        "pageNumber": 10,
+        "text": "No! Cat is in the box.\nCat has a bed!",
+        "image": "stories/anne/images/repeat-readers-v1/in-the-box-v1-10.webp",
+        "altText": "An orange cat sits happily among the toys in the box; the sisters laugh.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 10: An orange cat sits happily among the toys in the box; the sisters laugh.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/in-the-box-v1-10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "a-bed-for-cat-v1",
+    "title": "A Bed for Cat",
+    "series": "Little Words, Big Giggles",
+    "readingLevel": "repetitive beginner",
+    "description": "So many places for a nap. Which bed will Cat pick?",
+    "coverImage": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-1.webp",
+    "sourceType": "manual",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Cat can nap on the mat.\nBut Cat will not nap.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-1.webp",
+        "altText": "Anna offers a green mat; Cat stays beside it, awake.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 1: Anna offers a green mat; Cat stays beside it, awake.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-1.mp3"
+      },
+      {
+        "pageNumber": 2,
+        "text": "Cat can nap on the rug.\nBut Cat will not nap.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-2.webp",
+        "altText": "Sarah offers a pink rug; Cat stays beside it, awake.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 2: Sarah offers a pink rug; Cat stays beside it, awake.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-2.mp3"
+      },
+      {
+        "pageNumber": 3,
+        "text": "Cat can nap on the bed.\nBut Cat will not nap.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-3.webp",
+        "altText": "Anna offers a bed; Cat stays on the floor.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 3: Anna offers a bed; Cat stays on the floor.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-3.mp3"
+      },
+      {
+        "pageNumber": 4,
+        "text": "Cat can nap in the cot.\nBut Cat will not nap.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-4.webp",
+        "altText": "Sarah offers an empty cot; Cat stays outside.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 4: Sarah offers an empty cot; Cat stays outside.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-4.mp3"
+      },
+      {
+        "pageNumber": 5,
+        "text": "Cat can nap in the bag.\nBut Cat will not nap.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-5.webp",
+        "altText": "Anna offers a soft bag; Cat turns away.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 5: Anna offers a soft bag; Cat turns away.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-5.mp3"
+      },
+      {
+        "pageNumber": 6,
+        "text": "Cat can nap in the box.\nBut Cat will not nap.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-6.webp",
+        "altText": "Sarah offers an empty box; Cat ignores it.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 6: Sarah offers an empty box; Cat ignores it.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-6.mp3"
+      },
+      {
+        "pageNumber": 7,
+        "text": "Cat can nap on the chair.\nBut Cat will not nap.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-7.webp",
+        "altText": "Anna offers a blue chair; Cat stays on the floor.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 7: Anna offers a blue chair; Cat stays on the floor.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-7.mp3"
+      },
+      {
+        "pageNumber": 8,
+        "text": "Cat can nap on my lap.\nBut Cat will not nap.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-8.webp",
+        "altText": "Sarah pats her empty lap; Cat walks past.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 8: Sarah pats her empty lap; Cat walks past.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-8.mp3"
+      },
+      {
+        "pageNumber": 9,
+        "text": "Dad has a nap.\nCat has a look.",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-9.webp",
+        "altText": "Dad sleeps on the sofa; Cat looks up at him.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 9: Dad sleeps on the sofa; Cat looks up at him.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-9.mp3"
+      },
+      {
+        "pageNumber": 10,
+        "text": "Now Cat can nap.\nDad is a bed!",
+        "image": "stories/anne/images/repeat-readers-v1/a-bed-for-cat-v1-10.webp",
+        "altText": "Cat naps on sleeping Dad while Anna and Sarah quietly giggle.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 10: Cat naps on sleeping Dad while Anna and Sarah quietly giggle.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/a-bed-for-cat-v1-10.mp3"
+      }
+    ]
+  },
+  {
+    "id": "wash-wash-v1",
+    "title": "Wash, Wash!",
+    "series": "Little Words, Big Giggles",
+    "readingLevel": "repetitive beginner",
+    "description": "Rub, rub, rub! The toys are clean. Then Dog comes by…",
+    "coverImage": "stories/anne/images/repeat-readers-v1/wash-wash-v1-1.webp",
+    "sourceType": "manual",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "text": "Wash the cup.\nRub, rub, rub!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-1.webp",
+        "altText": "Anna and Sarah wash a red cup in a shallow blue basin.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 1: Anna and Sarah wash a red cup in a shallow blue basin.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-1.mp3"
+      },
+      {
+        "pageNumber": 2,
+        "text": "Wash the car.\nRub, rub, rub!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-2.webp",
+        "altText": "They wash a blue toy car.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 2: They wash a blue toy car.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-2.mp3"
+      },
+      {
+        "pageNumber": 3,
+        "text": "Wash the pig.\nRub, rub, rub!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-3.webp",
+        "altText": "They wash a pink toy pig.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 3: They wash a pink toy pig.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-3.mp3"
+      },
+      {
+        "pageNumber": 4,
+        "text": "Wash the ball.\nRub, rub, rub!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-4.webp",
+        "altText": "They wash a red ball.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 4: They wash a red ball.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-4.mp3"
+      },
+      {
+        "pageNumber": 5,
+        "text": "Wash the doll.\nRub, rub, rub!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-5.webp",
+        "altText": "They wash a waterproof doll.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 5: They wash a waterproof doll.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-5.mp3"
+      },
+      {
+        "pageNumber": 6,
+        "text": "Wash the duck.\nRub, rub, rub!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-6.webp",
+        "altText": "They wash a rubber duck.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 6: They wash a rubber duck.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-6.mp3"
+      },
+      {
+        "pageNumber": 7,
+        "text": "Wash the boat.\nRub, rub, rub!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-7.webp",
+        "altText": "They wash a toy boat.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 7: They wash a toy boat.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-7.mp3"
+      },
+      {
+        "pageNumber": 8,
+        "text": "Wash the pot.\nRub, rub, rub!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-8.webp",
+        "altText": "They wash a purple pot.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 8: They wash a purple pot.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-8.mp3"
+      },
+      {
+        "pageNumber": 9,
+        "text": "Look! It is all done.\nTime for a hug.",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-9.webp",
+        "altText": "The clean toys sit on a towel; the girls open their arms for a hug.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 9: The clean toys sit on a towel; the girls open their arms for a hug.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-9.mp3"
+      },
+      {
+        "pageNumber": 10,
+        "text": "Oh, no! Here is Dog.\nWash us, too!",
+        "image": "stories/anne/images/repeat-readers-v1/wash-wash-v1-10.webp",
+        "altText": "A muddy dog shakes mud onto the surprised, laughing girls.",
+        "imagePrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork. Panel 10: A muddy dog shakes mud onto the surprised, laughing girls.",
+        "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+        "audio": "stories/anne/audio/repeat-readers-v1/wash-wash-v1-10.mp3"
+      }
+    ]
+  },
+  {
     "id": "lava-girls-tropical-adventure",
     "title": "The Lava Girls' Tropical Adventure",
     "series": "PDF Stories",

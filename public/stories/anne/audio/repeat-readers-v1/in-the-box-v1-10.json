@@ -1,0 +1,61 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "No! Cat is in the box.\nCat has a bed!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "No",
+      "offset": 1043330,
+      "duration": 5298750
+    },
+    {
+      "text": "Cat",
+      "offset": 15760830,
+      "duration": 2853330
+    },
+    {
+      "text": "is",
+      "offset": 18750000,
+      "duration": 1222910
+    },
+    {
+      "text": "in",
+      "offset": 20108750,
+      "duration": 1087080
+    },
+    {
+      "text": "the",
+      "offset": 21331660,
+      "duration": 815410
+    },
+    {
+      "text": "box",
+      "offset": 22282500,
+      "duration": 6521660
+    },
+    {
+      "text": "Cat",
+      "offset": 38179160,
+      "duration": 2717500
+    },
+    {
+      "text": "has",
+      "offset": 41032500,
+      "duration": 1766250
+    },
+    {
+      "text": "a",
+      "offset": 42934580,
+      "duration": 679160
+    },
+    {
+      "text": "bed",
+      "offset": 43750000,
+      "duration": 4619580
+    }
+  ]
+}

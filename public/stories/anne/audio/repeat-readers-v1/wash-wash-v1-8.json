@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Wash the pot.\nRub, rub, rub!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Wash",
+      "offset": 1043330,
+      "duration": 3260830
+    },
+    {
+      "text": "the",
+      "offset": 4440410,
+      "duration": 1087080
+    },
+    {
+      "text": "pot",
+      "offset": 5662910,
+      "duration": 5978330
+    },
+    {
+      "text": "Rub",
+      "offset": 21059580,
+      "duration": 4076250
+    },
+    {
+      "text": "rub",
+      "offset": 27173750,
+      "duration": 2989160
+    },
+    {
+      "text": "rub",
+      "offset": 32201250,
+      "duration": 3260830
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Oh, no! Here is Dog.\nWash us, too!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Oh",
+      "offset": 1043330,
+      "duration": 3940410
+    },
+    {
+      "text": "no",
+      "offset": 7157500,
+      "duration": 4347910
+    },
+    {
+      "text": "Here",
+      "offset": 20923750,
+      "duration": 2581660
+    },
+    {
+      "text": "is",
+      "offset": 23641250,
+      "duration": 1494580
+    },
+    {
+      "text": "Dog",
+      "offset": 25271660,
+      "duration": 5162910
+    },
+    {
+      "text": "Wash",
+      "offset": 39809580,
+      "duration": 3804160
+    },
+    {
+      "text": "us",
+      "offset": 43750000,
+      "duration": 3260830
+    },
+    {
+      "text": "too",
+      "offset": 48912910,
+      "duration": 4755410
+    }
+  ]
+}

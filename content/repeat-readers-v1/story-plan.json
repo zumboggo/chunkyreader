@@ -1,0 +1,101 @@
+{
+  "commonPrompt": "Built-in imagegen: one contact sheet per story, exactly ten equal cells in a two-column five-row grid, row-major order, narrow white gutters. Soft pastel preschool cartoon, clear outlines, sparse backgrounds. Anna has long brown hair and a pink dress; Sarah has a brown bob and a purple dress. Keep identities consistent. No text in artwork.",
+  "negativePrompt": "No text, letters, captions, page numbers, speech balloons, logos, extra panels or objects crossing the grid gutters.",
+  "grid": {
+    "columns": 2,
+    "rows": 5,
+    "insetPixels": 6
+  },
+  "stories": [
+    {
+      "id": "in-the-box-v1",
+      "title": "In the Box",
+      "sheet": "box",
+      "description": "A toy, a toy, one more toy… and a furry surprise.",
+      "texts": [
+        "Here is a box.\nIt is a big box.",
+        "Put in the red ball.\nIn it goes.",
+        "Put in the toy bus.\nIn it goes.",
+        "Put in the doll.\nIn it goes.",
+        "Put in the book.\nIn it goes.",
+        "Put in the sock.\nIn it goes.",
+        "Put in the hat.\nIn it goes.",
+        "Put in the toy pig.\nIn it goes.",
+        "Look in the box.\nIs that all?",
+        "No! Cat is in the box.\nCat has a bed!"
+      ],
+      "scenes": [
+        "Anna and Sarah show an empty open cardboard box.",
+        "Sarah puts a red ball into the box.",
+        "Anna adds a blue toy bus.",
+        "Sarah adds a rag doll.",
+        "Anna adds a green book.",
+        "Sarah adds a yellow sock.",
+        "Anna adds a red hat.",
+        "Sarah adds a pink toy pig.",
+        "The sisters look at the full box, thinking they have finished.",
+        "An orange cat sits happily among the toys in the box; the sisters laugh."
+      ]
+    },
+    {
+      "id": "a-bed-for-cat-v1",
+      "title": "A Bed for Cat",
+      "sheet": "cat",
+      "description": "So many places for a nap. Which bed will Cat pick?",
+      "texts": [
+        "Cat can nap on the mat.\nBut Cat will not nap.",
+        "Cat can nap on the rug.\nBut Cat will not nap.",
+        "Cat can nap on the bed.\nBut Cat will not nap.",
+        "Cat can nap in the cot.\nBut Cat will not nap.",
+        "Cat can nap in the bag.\nBut Cat will not nap.",
+        "Cat can nap in the box.\nBut Cat will not nap.",
+        "Cat can nap on the chair.\nBut Cat will not nap.",
+        "Cat can nap on my lap.\nBut Cat will not nap.",
+        "Dad has a nap.\nCat has a look.",
+        "Now Cat can nap.\nDad is a bed!"
+      ],
+      "scenes": [
+        "Anna offers a green mat; Cat stays beside it, awake.",
+        "Sarah offers a pink rug; Cat stays beside it, awake.",
+        "Anna offers a bed; Cat stays on the floor.",
+        "Sarah offers an empty cot; Cat stays outside.",
+        "Anna offers a soft bag; Cat turns away.",
+        "Sarah offers an empty box; Cat ignores it.",
+        "Anna offers a blue chair; Cat stays on the floor.",
+        "Sarah pats her empty lap; Cat walks past.",
+        "Dad sleeps on the sofa; Cat looks up at him.",
+        "Cat naps on sleeping Dad while Anna and Sarah quietly giggle."
+      ]
+    },
+    {
+      "id": "wash-wash-v1",
+      "title": "Wash, Wash!",
+      "sheet": "wash",
+      "description": "Rub, rub, rub! The toys are clean. Then Dog comes by…",
+      "texts": [
+        "Wash the cup.\nRub, rub, rub!",
+        "Wash the car.\nRub, rub, rub!",
+        "Wash the pig.\nRub, rub, rub!",
+        "Wash the ball.\nRub, rub, rub!",
+        "Wash the doll.\nRub, rub, rub!",
+        "Wash the duck.\nRub, rub, rub!",
+        "Wash the boat.\nRub, rub, rub!",
+        "Wash the pot.\nRub, rub, rub!",
+        "Look! It is all done.\nTime for a hug.",
+        "Oh, no! Here is Dog.\nWash us, too!"
+      ],
+      "scenes": [
+        "Anna and Sarah wash a red cup in a shallow blue basin.",
+        "They wash a blue toy car.",
+        "They wash a pink toy pig.",
+        "They wash a red ball.",
+        "They wash a waterproof doll.",
+        "They wash a rubber duck.",
+        "They wash a toy boat.",
+        "They wash a purple pot.",
+        "The clean toys sit on a towel; the girls open their arms for a hug.",
+        "A muddy dog shakes mud onto the surprised, laughing girls."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Wash the pig.\nRub, rub, rub!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Wash",
+      "offset": 1043330,
+      "duration": 3260830
+    },
+    {
+      "text": "the",
+      "offset": 4440410,
+      "duration": 1087080
+    },
+    {
+      "text": "pig",
+      "offset": 5662910,
+      "duration": 5298750
+    },
+    {
+      "text": "Rub",
+      "offset": 20380410,
+      "duration": 4076250
+    },
+    {
+      "text": "rub",
+      "offset": 26494580,
+      "duration": 2989160
+    },
+    {
+      "text": "rub",
+      "offset": 31521660,
+      "duration": 3260830
+    }
+  ]
+}

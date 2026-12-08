@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Dad has a nap.\nCat has a look.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Dad",
+      "offset": 1043330,
+      "duration": 2989160
+    },
+    {
+      "text": "has",
+      "offset": 4168330,
+      "duration": 1766250
+    },
+    {
+      "text": "a",
+      "offset": 6070830,
+      "duration": 543330
+    },
+    {
+      "text": "nap",
+      "offset": 6750000,
+      "duration": 4755410
+    },
+    {
+      "text": "Cat",
+      "offset": 20923750,
+      "duration": 2989160
+    },
+    {
+      "text": "has",
+      "offset": 24048750,
+      "duration": 1902080
+    },
+    {
+      "text": "a",
+      "offset": 26087080,
+      "duration": 679160
+    },
+    {
+      "text": "look",
+      "offset": 26902080,
+      "duration": 4891250
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Cat can nap on my lap.\nBut Cat will not nap.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Cat",
+      "offset": 1043330,
+      "duration": 3125000
+    },
+    {
+      "text": "can",
+      "offset": 4304160,
+      "duration": 1766250
+    },
+    {
+      "text": "nap",
+      "offset": 6206660,
+      "duration": 2445830
+    },
+    {
+      "text": "on",
+      "offset": 8787910,
+      "duration": 1358750
+    },
+    {
+      "text": "my",
+      "offset": 10282500,
+      "duration": 1358750
+    },
+    {
+      "text": "lap",
+      "offset": 11777080,
+      "duration": 4891250
+    },
+    {
+      "text": "But",
+      "offset": 26087080,
+      "duration": 2173750
+    },
+    {
+      "text": "Cat",
+      "offset": 28396660,
+      "duration": 3125000
+    },
+    {
+      "text": "will",
+      "offset": 31657500,
+      "duration": 1222910
+    },
+    {
+      "text": "not",
+      "offset": 33016250,
+      "duration": 2445830
+    },
+    {
+      "text": "nap",
+      "offset": 35597910,
+      "duration": 4483750
+    }
+  ]
+}

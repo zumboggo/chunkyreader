@@ -21,3 +21,7 @@ public/guided-words/**/*.wav
 
 # Cached free Edge story narration, with matching SSML and metadata.
 !public/stories/adventures/v1/audio/family-edge-v1/*.mp3
+
+# Ten-panel beginner storybooks and free cached narration.
+!public/stories/anne/images/repeat-readers-v1/*.webp
+!public/stories/anne/audio/repeat-readers-v1/*.mp3

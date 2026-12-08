@@ -1,0 +1,66 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Cat can nap on the mat.\nBut Cat will not nap.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Cat",
+      "offset": 1043330,
+      "duration": 3260830
+    },
+    {
+      "text": "can",
+      "offset": 4440410,
+      "duration": 1766250
+    },
+    {
+      "text": "nap",
+      "offset": 6342500,
+      "duration": 2445830
+    },
+    {
+      "text": "on",
+      "offset": 8923750,
+      "duration": 1358750
+    },
+    {
+      "text": "the",
+      "offset": 10418330,
+      "duration": 951250
+    },
+    {
+      "text": "mat",
+      "offset": 11505410,
+      "duration": 5162910
+    },
+    {
+      "text": "But",
+      "offset": 26087080,
+      "duration": 2173750
+    },
+    {
+      "text": "Cat",
+      "offset": 28396660,
+      "duration": 3125000
+    },
+    {
+      "text": "will",
+      "offset": 31657500,
+      "duration": 1222910
+    },
+    {
+      "text": "not",
+      "offset": 33016250,
+      "duration": 2445830
+    },
+    {
+      "text": "nap",
+      "offset": 35597910,
+      "duration": 4483750
+    }
+  ]
+}

@@ -1711,6 +1711,7 @@ function StorySection({
 }
 
 function storyDifficulty(story: Story): StoryDifficultyFilter {
+  if (story.readingLevel === 'repetitive beginner') return 'easy'
   if (story.readingLevel === 'older reader') return story.pages.length > 10 ? 'longer' : 'growing'
   if (story.pages.length > 6) return 'longer'
   if (story.pages.length > 3) return 'growing'

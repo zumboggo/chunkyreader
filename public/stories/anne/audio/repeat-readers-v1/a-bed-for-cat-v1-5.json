@@ -1,0 +1,66 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Cat can nap in the bag.\nBut Cat will not nap.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Cat",
+      "offset": 1043330,
+      "duration": 3125000
+    },
+    {
+      "text": "can",
+      "offset": 4304160,
+      "duration": 1766250
+    },
+    {
+      "text": "nap",
+      "offset": 6206660,
+      "duration": 2445830
+    },
+    {
+      "text": "in",
+      "offset": 8787910,
+      "duration": 951250
+    },
+    {
+      "text": "the",
+      "offset": 9875000,
+      "duration": 815410
+    },
+    {
+      "text": "bag",
+      "offset": 10826250,
+      "duration": 5027080
+    },
+    {
+      "text": "But",
+      "offset": 25271660,
+      "duration": 2173750
+    },
+    {
+      "text": "Cat",
+      "offset": 27581660,
+      "duration": 3125000
+    },
+    {
+      "text": "will",
+      "offset": 30842500,
+      "duration": 1222910
+    },
+    {
+      "text": "not",
+      "offset": 32201250,
+      "duration": 2445830
+    },
+    {
+      "text": "nap",
+      "offset": 34782500,
+      "duration": 4483750
+    }
+  ]
+}

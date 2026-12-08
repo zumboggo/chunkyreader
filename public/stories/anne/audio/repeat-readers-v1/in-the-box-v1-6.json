@@ -1,0 +1,46 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Put in the sock.\nIn it goes.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Put",
+      "offset": 1043330,
+      "duration": 2037910
+    },
+    {
+      "text": "in",
+      "offset": 3217500,
+      "duration": 951250
+    },
+    {
+      "text": "the",
+      "offset": 4304160,
+      "duration": 1087080
+    },
+    {
+      "text": "sock",
+      "offset": 5527080,
+      "duration": 6114160
+    },
+    {
+      "text": "In",
+      "offset": 21059580,
+      "duration": 1630410
+    },
+    {
+      "text": "it",
+      "offset": 22826250,
+      "duration": 1222910
+    },
+    {
+      "text": "goes",
+      "offset": 24184580,
+      "duration": 5978330
+    }
+  ]
+}

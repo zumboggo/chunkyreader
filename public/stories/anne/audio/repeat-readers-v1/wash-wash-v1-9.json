@@ -1,0 +1,56 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Look! It is all done.\nTime for a hug.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Look",
+      "offset": 1043330,
+      "duration": 5570830
+    },
+    {
+      "text": "It",
+      "offset": 16032500,
+      "duration": 1630410
+    },
+    {
+      "text": "is",
+      "offset": 17798750,
+      "duration": 1494580
+    },
+    {
+      "text": "all",
+      "offset": 19429160,
+      "duration": 2173750
+    },
+    {
+      "text": "done",
+      "offset": 21739160,
+      "duration": 4891250
+    },
+    {
+      "text": "Time",
+      "offset": 36005410,
+      "duration": 2717500
+    },
+    {
+      "text": "for",
+      "offset": 38858750,
+      "duration": 1766250
+    },
+    {
+      "text": "a",
+      "offset": 40760830,
+      "duration": 543330
+    },
+    {
+      "text": "hug",
+      "offset": 41440410,
+      "duration": 5027080
+    }
+  ]
+}
