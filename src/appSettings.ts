@@ -3,6 +3,7 @@ import type { SectionId } from './types'
 
 export interface AppSettings {
   autoplayAudio: boolean
+  storyAutoplayAudio: boolean
   mangmiAirY: boolean
   darkMode: boolean
   showProgress: boolean
@@ -26,6 +27,7 @@ export const defaultControllerKeys: ControllerKeyMap = {
 
 export const defaultAppSettings: AppSettings = {
   autoplayAudio: true,
+  storyAutoplayAudio: false,
   mangmiAirY: false,
   darkMode: false,
   showProgress: true,

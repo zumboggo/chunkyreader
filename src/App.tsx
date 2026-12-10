@@ -1735,12 +1735,14 @@ function StoryReader({
   onPageIndexChange: (index: number) => void
   onComplete: () => void
 }) {
+  const [storyAutoplay, setStoryAutoplay] = useState(() => loadAppSettings().storyAutoplayAudio)
   const page = story.pages[Math.min(pageIndex, story.pages.length - 1)]
   const narration = useNarration(
     complete ? 'ui:story:complete' : `story:${story.id}:page:${page.pageNumber}`,
     complete ? 'The End. You finished the story!' : page.text,
     `${story.id}:${complete ? 'complete' : page.pageNumber}`,
     complete ? undefined : page.audio,
+    storyAutoplay,
   )
 
   const nextPage = useCallback(() => {
@@ -1804,6 +1806,19 @@ function StoryReader({
           <strong>Page {page.pageNumber} of {story.pages.length}</strong>
         </div>
       </div>
+      <button
+        type="button"
+        className="sound-button"
+        aria-pressed={storyAutoplay}
+        onClick={() => {
+          const enabled = !storyAutoplay
+          stopAudioPlayback()
+          setStoryAutoplay(enabled)
+          saveAppSettings({ ...loadAppSettings(), storyAutoplayAudio: enabled })
+        }}
+      >
+        Automatic reading: {storyAutoplay ? 'On' : 'Off'}
+      </button>
       <div className="story-page-progress" aria-label="Story page progress">
         {story.pages.map((storyPage, index) => (
           <span key={storyPage.pageNumber} className={index <= pageIndex ? 'active' : ''} />

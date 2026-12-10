@@ -69,10 +69,13 @@ export async function playNarrationClip(
   id: string,
   fallbackText?: string,
   directAudioPath?: string,
+  isCancelled: () => boolean = () => false,
 ): Promise<NarrationStatus> {
   if (directAudioPath) {
     try {
-      await playAudioUrl(await resolveInstalledOrNetworkUrl(directAudioPath))
+      const url = await resolveInstalledOrNetworkUrl(directAudioPath)
+      if (isCancelled()) return 'idle'
+      await playAudioUrl(url)
       autoplayUnlocked = true
       try {
         localStorage.setItem(autoplayUnlockedKey, 'true')
@@ -86,13 +89,16 @@ export async function playNarrationClip(
   }
 
   const clip = await findAudioClip(id)
+  if (isCancelled()) return 'idle'
   if (!clip?.audioPath) {
     if (fallbackText) speakFallback(fallbackText)
     return 'missing'
   }
 
   try {
-    await playAudioUrl(await resolveInstalledOrNetworkUrl(clip.audioPath))
+    const url = await resolveInstalledOrNetworkUrl(clip.audioPath)
+    if (isCancelled()) return 'idle'
+    await playAudioUrl(url)
     autoplayUnlocked = true
     try {
       localStorage.setItem(autoplayUnlockedKey, 'true')
@@ -110,29 +116,37 @@ export function useNarration(
   fallbackText: string | undefined,
   key: string,
   directAudioPath?: string,
+  autoplay?: boolean,
 ) {
-  const lastKey = useRef('')
+  const generation = useRef(0)
   const [status, setStatus] = useState<NarrationStatus>('idle')
 
   useEffect(() => {
-    if (!clipId || lastKey.current === key) return
-    lastKey.current = key
+    const token = ++generation.current
     setStatus('idle')
-    if (!loadAppSettings().autoplayAudio) {
+    const enabled = autoplay ?? loadAppSettings().autoplayAudio
+    let timer: number | undefined
+    if (clipId && enabled) {
+      timer = window.setTimeout(() => {
+        void playNarrationClip(clipId, fallbackText, directAudioPath, () => token !== generation.current)
+          .then(next => { if (token === generation.current) setStatus(next) })
+      }, autoplayUnlocked ? 220 : 360)
+    } else if (clipId) {
       setStatus('blocked')
-      return
     }
-    const timer = window.setTimeout(() => {
-      void playNarrationClip(clipId, fallbackText, directAudioPath).then(setStatus)
-    }, autoplayUnlocked ? 220 : 360)
-    return () => window.clearTimeout(timer)
-  }, [clipId, directAudioPath, fallbackText, key])
+    return () => {
+      window.clearTimeout(timer)
+      generation.current++
+      stopAudioPlayback()
+    }
+  }, [clipId, directAudioPath, fallbackText, key, autoplay])
 
   async function replay() {
     if (!clipId) return
+    const token = ++generation.current
     setStatus('idle')
-    const nextStatus = await playNarrationClip(clipId, fallbackText, directAudioPath)
-    setStatus(nextStatus)
+    const nextStatus = await playNarrationClip(clipId, fallbackText, directAudioPath, () => token !== generation.current)
+    if (token === generation.current) setStatus(nextStatus)
   }
 
   return {
