@@ -1,0 +1,46 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Hic-hop! Look! I can do it, too!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Hic-hop",
+      "offset": 1043330,
+      "duration": 6929160
+    },
+    {
+      "text": "Look",
+      "offset": 17255410,
+      "duration": 4619580
+    },
+    {
+      "text": "I",
+      "offset": 31114160,
+      "duration": 1902080
+    },
+    {
+      "text": "can",
+      "offset": 33152080,
+      "duration": 2445830
+    },
+    {
+      "text": "do",
+      "offset": 35733750,
+      "duration": 2173750
+    },
+    {
+      "text": "it",
+      "offset": 38043330,
+      "duration": 2173750
+    },
+    {
+      "text": "too",
+      "offset": 41304160,
+      "duration": 4212080
+    }
+  ]
+}

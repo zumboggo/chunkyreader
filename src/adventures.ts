@@ -1,4 +1,8 @@
 export const ADVENTURES = [
+  {id:"call-in-the-grove-v1",title:"Call in the Grove",description:"Can Anna catch the little voice in the bamboo?",cover:"call-in-the-grove-v1.webp"},
+  {id:"ring-ring-duck-v1",title:"Ring, Ring, Duck!",description:"Anna hears a call at a Chengdu toy stall.",cover:"ring-ring-duck-v1.webp"},
+  {id:"the-hic-hop-v1",title:"The Hic-Hop",description:"A hiccup joins the dance in a Chengdu square.",cover:"the-hic-hop-v1.webp"},
+  {id:"take-a-bow-v1",title:"Take a Bow",description:"Anna asks for a bow on a little Chengdu stage.",cover:"take-a-bow-v1.webp"},
   {id:"the-pond-pal-v1",edition:"the-pond-pal-v2",title:"The Pond Pal",description:"Who waves back in a Chengdu park?",cover:"the-pond-pal-v2.webp"},
   {id:"the-mask-game-v1",edition:"the-mask-game-v2",title:"The Mask Game",description:"A big old mask gives Sarah an idea at a Chengdu museum.",cover:"the-mask-game-v1.webp"},
   {id:"who-said-roar-v1",edition:"who-said-roar-v2",title:"Who Said Roar?",description:"A very small roar hides in a Chengdu library.",cover:"who-said-roar-v1.webp"},

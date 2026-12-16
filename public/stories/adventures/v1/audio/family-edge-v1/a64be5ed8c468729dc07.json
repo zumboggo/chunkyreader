@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Give a hint. Name its tint.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Give",
+      "offset": 1043330,
+      "duration": 1902080
+    },
+    {
+      "text": "a",
+      "offset": 3081660,
+      "duration": 679160
+    },
+    {
+      "text": "hint",
+      "offset": 3896660,
+      "duration": 5027080
+    },
+    {
+      "text": "Name",
+      "offset": 18342500,
+      "duration": 2717500
+    },
+    {
+      "text": "its",
+      "offset": 21195830,
+      "duration": 1902080
+    },
+    {
+      "text": "tint",
+      "offset": 23233750,
+      "duration": 5027080
+    }
+  ]
+}

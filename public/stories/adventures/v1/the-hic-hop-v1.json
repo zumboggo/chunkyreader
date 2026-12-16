@@ -1,0 +1,132 @@
+{
+  "format": 2,
+  "id": "the-hic-hop-v1",
+  "title": "The Hic-Hop",
+  "description": "A hiccup joins the dance in a Chengdu square.",
+  "version": 1,
+  "cover": "stories/adventures/v1/the-hic-hop-v1.webp",
+  "castLabel": "Anna & Sarah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/the-hic-hop-v1.webp",
+    "alt": "A hiccup joins the dance in a Chengdu square."
+  },
+  "notice": "A make-believe day in Chengdu with Anna and Sarah. Read and choose, or listen together.",
+  "focusWords": [
+    "hop",
+    "dip",
+    "tip",
+    "hic",
+    "step"
+  ],
+  "script": "story 2\nscene set\nshow Anna happy left\nshow Sarah curious right\nmove Sarah turn\ncamera wide cut\nlook Anna Sarah\nlook Sarah Anna\nreact Anna wave\nI: In a Chengdu square, Anna has a dance to share.\nreact Anna nod\nAnna [happy]: Do as I do. Just us two!\nchoice pick1\noption opt0 \"Hop up.\" -> p1b0\noption opt1 \"Dip down.\" -> p1b1\nlabel p1b0\nreact Anna dance-hop\nreact Sarah dance-hop\nSarah [happy]: Hop, hop! Up we pop!\ngoto join1\nlabel p1b1\nreact Anna crouch\nreact Sarah crouch\nSarah [happy]: Dip, dip! Down we slip!\ngoto join1\nlabel join1\nreact Anna point\nAnna [happy]: Do as I do. One more for you!\nchoice pick2\noption opt0 \"Tip your head.\" -> p2b0\noption opt1 \"Wave a hand.\" -> p2b1\nlabel p2b0\nrest Anna head-tip\nrest Sarah head-tip\nSarah [happy]: Tip, tip! Just like you!\ngoto join2\nlabel p2b1\nreact Anna wave\nreact Sarah wave\nSarah [happy]: Wave, wave! I can, too!\ngoto join2\nlabel join2\nrest Anna relaxed\nrest Sarah relaxed\nreact Sarah dance-hop\nSarah [surprised]: Hic! Oh no! I did a hop!\nreact Anna ear-cup\nAnna [curious]: That bit was new. What did you do?\nchoice pick3\noption opt0 \"Try to stop.\" -> p3b0\noption opt1 \"Warn Anna.\" -> p3b1\nlabel p3b0\nrest Sarah still\nSarah [determined]: Stay still. Stay still. I think I will.\ngoto join3\nlabel p3b1\nreact Sarah point\nSarah [worried]: Look out! One more is on its way!\ngoto join3\nlabel join3\nreact Sarah dance-hop\nSarah [surprised]: Hic! Up I go!\nreact Anna dance-hop\nAnna [happy]: Hic-hop! Look! I can do it, too!\nreact Sarah cheer\nSarah [laughing]: Now YOU do as I do!\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      }
+    },
+    "backgrounds": {
+      "set": {
+        "src": "stories/adventures/v1/the-hic-hop-v1.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "hop": "stories/adventures/v1/audio/family-edge-v1/feb787e0693090f41146.mp3",
+    "dip": "stories/adventures/v1/audio/family-edge-v1/8763ff9df77dee56e597.mp3",
+    "tip": "stories/adventures/v1/audio/family-edge-v1/257d4ec81d83ba594ba5.mp3",
+    "hic": "stories/adventures/v1/audio/family-edge-v1/2dc6640d2a10ca6a57d8.mp3",
+    "step": "stories/adventures/v1/audio/family-edge-v1/b9794e0bfafd8a6cdd6d.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "In a Chengdu square, Anna has a dance to share.": "stories/adventures/v1/audio/family-edge-v1/7aaaf7b9bba6ba4f04b6.mp3",
+    "Do as I do. Just us two!": "stories/adventures/v1/audio/family-edge-v1/663e2d061e51e348abbf.mp3",
+    "Hop, hop! Up we pop!": "stories/adventures/v1/audio/family-edge-v1/fc70b5b35a69d6ae549f.mp3",
+    "Dip, dip! Down we slip!": "stories/adventures/v1/audio/family-edge-v1/33364f5e6e8d9b2c14e1.mp3",
+    "Do as I do. One more for you!": "stories/adventures/v1/audio/family-edge-v1/7e94ef1f613c94591bc7.mp3",
+    "Tip, tip! Just like you!": "stories/adventures/v1/audio/family-edge-v1/e82d4cca13a4c8a7a4e5.mp3",
+    "Wave, wave! I can, too!": "stories/adventures/v1/audio/family-edge-v1/91d20482831723cac522.mp3",
+    "Hic! Oh no! I did a hop!": "stories/adventures/v1/audio/family-edge-v1/5aa6cbe0b1db9b1ef054.mp3",
+    "That bit was new. What did you do?": "stories/adventures/v1/audio/family-edge-v1/46682690637ff88bc5aa.mp3",
+    "Stay still. Stay still. I think I will.": "stories/adventures/v1/audio/family-edge-v1/4c9833f60de1378c5ff7.mp3",
+    "Look out! One more is on its way!": "stories/adventures/v1/audio/family-edge-v1/a007329989d88a7de12a.mp3",
+    "Hic! Up I go!": "stories/adventures/v1/audio/family-edge-v1/f5294e518bd9be4b8e20.mp3",
+    "Hic-hop! Look! I can do it, too!": "stories/adventures/v1/audio/family-edge-v1/5e0e295ea6d23f5c88a4.mp3",
+    "Now YOU do as I do!": "stories/adventures/v1/audio/family-edge-v1/eb1dab8ee889924b776d.mp3",
+    "Hop up. Dip down.": "stories/adventures/v1/audio/family-edge-v1/0af0fedbe260d2c4294b.mp3",
+    "Tip your head. Wave a hand.": "stories/adventures/v1/audio/family-edge-v1/20e1eca61490a507a7b4.mp3",
+    "Try to stop. Warn Anna.": "stories/adventures/v1/audio/family-edge-v1/27613b6df49caf43ccbe.mp3"
+  },
+  "dialogueAudio": {
+    "Anna": {
+      "Do as I do. Just us two!": "stories/adventures/v1/audio/family-edge-v1/663e2d061e51e348abbf.mp3",
+      "Do as I do. One more for you!": "stories/adventures/v1/audio/family-edge-v1/7e94ef1f613c94591bc7.mp3",
+      "That bit was new. What did you do?": "stories/adventures/v1/audio/family-edge-v1/46682690637ff88bc5aa.mp3",
+      "Hic-hop! Look! I can do it, too!": "stories/adventures/v1/audio/family-edge-v1/5e0e295ea6d23f5c88a4.mp3"
+    },
+    "Sarah": {
+      "Hop, hop! Up we pop!": "stories/adventures/v1/audio/family-edge-v1/fc70b5b35a69d6ae549f.mp3",
+      "Dip, dip! Down we slip!": "stories/adventures/v1/audio/family-edge-v1/33364f5e6e8d9b2c14e1.mp3",
+      "Tip, tip! Just like you!": "stories/adventures/v1/audio/family-edge-v1/e82d4cca13a4c8a7a4e5.mp3",
+      "Wave, wave! I can, too!": "stories/adventures/v1/audio/family-edge-v1/91d20482831723cac522.mp3",
+      "Hic! Oh no! I did a hop!": "stories/adventures/v1/audio/family-edge-v1/5aa6cbe0b1db9b1ef054.mp3",
+      "Stay still. Stay still. I think I will.": "stories/adventures/v1/audio/family-edge-v1/4c9833f60de1378c5ff7.mp3",
+      "Look out! One more is on its way!": "stories/adventures/v1/audio/family-edge-v1/a007329989d88a7de12a.mp3",
+      "Hic! Up I go!": "stories/adventures/v1/audio/family-edge-v1/f5294e518bd9be4b8e20.mp3",
+      "Now YOU do as I do!": "stories/adventures/v1/audio/family-edge-v1/eb1dab8ee889924b776d.mp3"
+    }
+  }
+}

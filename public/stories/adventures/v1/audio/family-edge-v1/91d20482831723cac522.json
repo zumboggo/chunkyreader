@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Wave, wave! I can, too!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Wave",
+      "offset": 1043330,
+      "duration": 4755410
+    },
+    {
+      "text": "wave",
+      "offset": 8516250,
+      "duration": 4891250
+    },
+    {
+      "text": "I",
+      "offset": 22826250,
+      "duration": 1902080
+    },
+    {
+      "text": "can",
+      "offset": 24864160,
+      "duration": 4212080
+    },
+    {
+      "text": "too",
+      "offset": 31521660,
+      "duration": 4076250
+    }
+  ]
+}

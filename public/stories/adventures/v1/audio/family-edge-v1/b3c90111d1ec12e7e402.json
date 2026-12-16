@@ -1,0 +1,56 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "It did not fall when I shook my head!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "It",
+      "offset": 1043330,
+      "duration": 1902080
+    },
+    {
+      "text": "did",
+      "offset": 3081660,
+      "duration": 1766250
+    },
+    {
+      "text": "not",
+      "offset": 4983750,
+      "duration": 3260830
+    },
+    {
+      "text": "fall",
+      "offset": 8380410,
+      "duration": 4076250
+    },
+    {
+      "text": "when",
+      "offset": 12592500,
+      "duration": 1766250
+    },
+    {
+      "text": "I",
+      "offset": 14494580,
+      "duration": 1222910
+    },
+    {
+      "text": "shook",
+      "offset": 15853330,
+      "duration": 3532500
+    },
+    {
+      "text": "my",
+      "offset": 19521660,
+      "duration": 2173750
+    },
+    {
+      "text": "head",
+      "offset": 21831660,
+      "duration": 4483750
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "It's my toy duck. The ring was ME!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "It's",
+      "offset": 1043330,
+      "duration": 2581660
+    },
+    {
+      "text": "my",
+      "offset": 3760830,
+      "duration": 1902080
+    },
+    {
+      "text": "toy",
+      "offset": 5798750,
+      "duration": 3532500
+    },
+    {
+      "text": "duck",
+      "offset": 9467500,
+      "duration": 4755410
+    },
+    {
+      "text": "The",
+      "offset": 23641250,
+      "duration": 2173750
+    },
+    {
+      "text": "ring",
+      "offset": 25951250,
+      "duration": 3668330
+    },
+    {
+      "text": "was",
+      "offset": 29755410,
+      "duration": 2581660
+    },
+    {
+      "text": "ME",
+      "offset": 32472910,
+      "duration": 3532500
+    }
+  ]
+}

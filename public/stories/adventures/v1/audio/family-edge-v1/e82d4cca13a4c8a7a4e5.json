@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Tip, tip! Just like you!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Tip",
+      "offset": 1043330,
+      "duration": 3668330
+    },
+    {
+      "text": "tip",
+      "offset": 7565410,
+      "duration": 3668330
+    },
+    {
+      "text": "Just",
+      "offset": 20787910,
+      "duration": 3804160
+    },
+    {
+      "text": "like",
+      "offset": 24728330,
+      "duration": 2717500
+    },
+    {
+      "text": "you",
+      "offset": 27581660,
+      "duration": 3804160
+    }
+  ]
+}

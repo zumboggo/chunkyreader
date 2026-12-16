@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "I have a test. I like pie best!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "I",
+      "offset": 1032500,
+      "duration": 1902080
+    },
+    {
+      "text": "have",
+      "offset": 3070830,
+      "duration": 2445830
+    },
+    {
+      "text": "a",
+      "offset": 5652080,
+      "duration": 951250
+    },
+    {
+      "text": "test",
+      "offset": 6739160,
+      "duration": 6114160
+    },
+    {
+      "text": "I",
+      "offset": 22282500,
+      "duration": 1766250
+    },
+    {
+      "text": "like",
+      "offset": 24184580,
+      "duration": 3396660
+    },
+    {
+      "text": "pie",
+      "offset": 27717500,
+      "duration": 2853330
+    },
+    {
+      "text": "best",
+      "offset": 30706660,
+      "duration": 5978330
+    }
+  ]
+}

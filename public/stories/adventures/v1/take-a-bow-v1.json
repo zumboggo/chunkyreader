@@ -1,0 +1,134 @@
+{
+  "format": 2,
+  "id": "take-a-bow-v1",
+  "title": "Take a Bow",
+  "description": "Anna asks for a bow on a little Chengdu stage.",
+  "version": 1,
+  "cover": "stories/adventures/v1/take-a-bow-v1.webp",
+  "castLabel": "Anna & Sarah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/take-a-bow-v1.webp",
+    "alt": "Anna asks for a bow on a little Chengdu stage."
+  },
+  "notice": "A make-believe day in Chengdu with Anna and Sarah. Read and choose, or listen together.",
+  "focusWords": [
+    "card",
+    "hair",
+    "show",
+    "low",
+    "toe"
+  ],
+  "script": "story 2\nscene set\nshow Anna happy left\nshow Sarah curious right\nmove Sarah turn\ncamera wide cut\nlook Anna front\nlook Sarah Anna\nprop Anna bow-card\nlook Sarah Anna\nI: On a Chengdu stage, Anna starts a show.\nlook Anna down\nAnna [curious]: My card says B, O, W. What can I do?\nlook Anna front\nreact Anna stage-bow\nAnna [happy]: Down I go. A bow, nice and low!\nreact Anna reach\nAnna [happy]: A bow for me? Can I have one, too?\nchoice pick1\noption opt0 \"Tip your head.\" -> p1b0\noption opt1 \"Ask Anna.\" -> p1b1\nlabel p1b0\nrest Sarah head-tip\nSarah [curious]: A bow? This one?\ngoto join1\nlabel p1b1\nreact Sarah shrug\nSarah [curious]: A big bow? A wee bow?\ngoto join1\nlabel join1\nreact Anna nod\nAnna [happy]: One bow will do. A bow from you!\nchoice pick2\noption opt0 \"Look up.\" -> p2b0\noption opt1 \"Look down.\" -> p2b1\nlabel p2b0\nlook Sarah up\nreact Sarah point-up\nSarah [curious]: Is it up here?\ngoto join2\nlabel p2b1\nlook Sarah down\nreact Sarah point-down\nSarah [curious]: Is it down near my shoe?\ngoto join2\nlabel join2\nlook Sarah Anna\nrest Sarah relaxed\nreact Sarah wink\nSarah [happy]: I have a bow. I had it all day!\nreact Anna ear-cup\nAnna [curious]: All day? Where did it stay?\nchoice pick3\noption opt0 \"Give a hint.\" -> p3b0\noption opt1 \"Name its tint.\" -> p3b1\nlabel p3b0\nreact Sarah shake-head\nSarah [happy]: It did not fall when I shook my head!\ngoto join3\nlabel p3b1\nrest Sarah head-tip\nSarah [happy]: Just look for a bit of red!\ngoto join3\nlabel join3\ncamera listener Sarah cut\nrest Sarah head-tip\nSarah [proud]: My bow is red. It's on my head!\ncamera wide cut\nreact Anna stage-bow\nreact Sarah stage-bow\nAnna [laughing]: One bow up high. Two bows down low!\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      }
+    },
+    "backgrounds": {
+      "set": {
+        "src": "stories/adventures/v1/take-a-bow-v1.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "card": "stories/adventures/v1/audio/family-edge-v1/e985a4f6a058a89e19a0.mp3",
+    "hair": "stories/adventures/v1/audio/family-edge-v1/54d6ee1bc44bf65082dc.mp3",
+    "show": "stories/adventures/v1/audio/family-edge-v1/e440ed2c6dee81af3b3b.mp3",
+    "low": "stories/adventures/v1/audio/family-edge-v1/5518c7cef06710cf3a28.mp3",
+    "toe": "stories/adventures/v1/audio/family-edge-v1/058b71e40d25a9e35b1a.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "On a Chengdu stage, Anna starts a show.": "stories/adventures/v1/audio/family-edge-v1/3e0f115c928d7181c152.mp3",
+    "My card says B, O, W. What can I do?": "stories/adventures/v1/audio/family-edge-v1/70af2b2c1da75a411cba.mp3",
+    "Down I go. A bow, nice and low!": "stories/adventures/v1/audio/family-edge-v1/9d48b66324d269d83008.mp3",
+    "A bow for me? Can I have one, too?": "stories/adventures/v1/audio/family-edge-v1/da0259003742416686f2.mp3",
+    "A bow? This one?": "stories/adventures/v1/audio/family-edge-v1/b3f17ee49fa455e91899.mp3",
+    "A big bow? A wee bow?": "stories/adventures/v1/audio/family-edge-v1/20b819795fbf41423459.mp3",
+    "One bow will do. A bow from you!": "stories/adventures/v1/audio/family-edge-v1/a64c22ffbefd5389c067.mp3",
+    "Is it up here?": "stories/adventures/v1/audio/family-edge-v1/be2e01d39dae52418335.mp3",
+    "Is it down near my shoe?": "stories/adventures/v1/audio/family-edge-v1/78da7d41dffa6bc74a16.mp3",
+    "I have a bow. I had it all day!": "stories/adventures/v1/audio/family-edge-v1/7f719e8cfeaecceda143.mp3",
+    "All day? Where did it stay?": "stories/adventures/v1/audio/family-edge-v1/a0ec87f93d54ab5b78a6.mp3",
+    "It did not fall when I shook my head!": "stories/adventures/v1/audio/family-edge-v1/b3c90111d1ec12e7e402.mp3",
+    "Just look for a bit of red!": "stories/adventures/v1/audio/family-edge-v1/53a5cba2b203ff34b170.mp3",
+    "My bow is red. It's on my head!": "stories/adventures/v1/audio/family-edge-v1/d90d19f444beb746a690.mp3",
+    "One bow up high. Two bows down low!": "stories/adventures/v1/audio/family-edge-v1/c2505319fbc81ef4f602.mp3",
+    "Tip your head. Ask Anna.": "stories/adventures/v1/audio/family-edge-v1/179eb31ca039478cc492.mp3",
+    "Look up. Look down.": "stories/adventures/v1/audio/family-edge-v1/d65729312ce93f852f1c.mp3",
+    "Give a hint. Name its tint.": "stories/adventures/v1/audio/family-edge-v1/a64be5ed8c468729dc07.mp3"
+  },
+  "dialogueAudio": {
+    "Anna": {
+      "My card says B, O, W. What can I do?": "stories/adventures/v1/audio/family-edge-v1/70af2b2c1da75a411cba.mp3",
+      "Down I go. A bow, nice and low!": "stories/adventures/v1/audio/family-edge-v1/9d48b66324d269d83008.mp3",
+      "A bow for me? Can I have one, too?": "stories/adventures/v1/audio/family-edge-v1/da0259003742416686f2.mp3",
+      "One bow will do. A bow from you!": "stories/adventures/v1/audio/family-edge-v1/a64c22ffbefd5389c067.mp3",
+      "All day? Where did it stay?": "stories/adventures/v1/audio/family-edge-v1/a0ec87f93d54ab5b78a6.mp3",
+      "One bow up high. Two bows down low!": "stories/adventures/v1/audio/family-edge-v1/c2505319fbc81ef4f602.mp3"
+    },
+    "Sarah": {
+      "A bow? This one?": "stories/adventures/v1/audio/family-edge-v1/b3f17ee49fa455e91899.mp3",
+      "A big bow? A wee bow?": "stories/adventures/v1/audio/family-edge-v1/20b819795fbf41423459.mp3",
+      "Is it up here?": "stories/adventures/v1/audio/family-edge-v1/be2e01d39dae52418335.mp3",
+      "Is it down near my shoe?": "stories/adventures/v1/audio/family-edge-v1/78da7d41dffa6bc74a16.mp3",
+      "I have a bow. I had it all day!": "stories/adventures/v1/audio/family-edge-v1/7f719e8cfeaecceda143.mp3",
+      "It did not fall when I shook my head!": "stories/adventures/v1/audio/family-edge-v1/b3c90111d1ec12e7e402.mp3",
+      "Just look for a bit of red!": "stories/adventures/v1/audio/family-edge-v1/53a5cba2b203ff34b170.mp3",
+      "My bow is red. It's on my head!": "stories/adventures/v1/audio/family-edge-v1/d90d19f444beb746a690.mp3"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Cake, cake, cake! I want cake!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Cake",
+      "offset": 1043330,
+      "duration": 4483750
+    },
+    {
+      "text": "cake",
+      "offset": 8380410,
+      "duration": 4483750
+    },
+    {
+      "text": "cake",
+      "offset": 15717500,
+      "duration": 4755410
+    },
+    {
+      "text": "I",
+      "offset": 29891250,
+      "duration": 1766250
+    },
+    {
+      "text": "want",
+      "offset": 31793330,
+      "duration": 4076250
+    },
+    {
+      "text": "cake",
+      "offset": 36005410,
+      "duration": 5027080
+    }
+  ]
+}

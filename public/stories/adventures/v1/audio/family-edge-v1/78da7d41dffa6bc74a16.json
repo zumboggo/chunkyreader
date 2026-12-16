@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Is it down near my shoe?",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Is",
+      "offset": 1043330,
+      "duration": 1902080
+    },
+    {
+      "text": "it",
+      "offset": 3081660,
+      "duration": 1630410
+    },
+    {
+      "text": "down",
+      "offset": 4847910,
+      "duration": 3125000
+    },
+    {
+      "text": "near",
+      "offset": 8108750,
+      "duration": 2173750
+    },
+    {
+      "text": "my",
+      "offset": 10418330,
+      "duration": 1766250
+    },
+    {
+      "text": "shoe",
+      "offset": 12320830,
+      "duration": 4347910
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "format": 2,
+  "id": "ring-ring-duck-v1",
+  "title": "Ring, Ring, Duck!",
+  "description": "Anna hears a call at a Chengdu toy stall.",
+  "version": 1,
+  "cover": "stories/adventures/v1/ring-ring-duck-v1.webp",
+  "castLabel": "Anna & Sarah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/ring-ring-duck-v1.webp",
+    "alt": "Anna hears a call at a Chengdu toy stall."
+  },
+  "notice": "A make-believe day in Chengdu with Anna and Sarah. Read and choose, or listen together.",
+  "focusWords": [
+    "ring",
+    "duck",
+    "call",
+    "bill",
+    "quack"
+  ],
+  "script": "story 2\nscene set\nshow Anna happy left\nshow Sarah curious right\nmove Sarah turn\ncamera wide cut\nlook Anna Sarah\nlook Sarah front\nI: At a toy stall in Chengdu, Sarah has a plan.\nreact Sarah wink\nSarah [happy]: Ring, ring! Who will pick up?\nreact Anna ear-cup\nAnna [curious]: A call for me? Where can it be?\nchoice pick1\noption opt0 \"Look up high.\" -> p1b0\noption opt1 \"Look down low.\" -> p1b1\nlabel p1b0\nlook Anna up\nreact Anna point-up\nAnna [curious]: A ring on the shelf?\ngoto join1\nlabel p1b1\nlook Anna down\nreact Anna crouch\nAnna [curious]: A ring by my toe?\ngoto join1\nlabel join1\nprop Sarah rubber-duck\nlook Sarah Anna\nSarah [happy]: Ring, ring! Say who you are!\nlook Anna Sarah\nreact Anna point\nAnna [curious]: That bill! That back! Is this a quack?\nchoice pick2\noption opt0 \"Say hi.\" -> p2b0\noption opt1 \"Ask its name.\" -> p2b1\nlabel p2b0\nreact Anna wave\nAnna [happy]: Hi, Duck! Is that you?\ngoto join2\nlabel p2b1\nreact Anna shrug\nAnna [curious]: Who is it? Give me a clue!\ngoto join2\nlabel join2\nreact Sarah nod\nSarah [happy]: Quack, quack! I can call back!\nreact Anna shake-head\nAnna [curious]: A bill and a back. But what made it ring?\nchoice pick3\noption opt0 \"Look at the bill.\" -> p3b0\noption opt1 \"Ask it to ring.\" -> p3b1\nlabel p3b0\nreact Anna point\nAnna [curious]: No keys. Just a beak!\ngoto join3\nlabel p3b1\nreact Anna ear-cup\nAnna [curious]: One more ring? Give me a peek!\ngoto join3\nlabel join3\nSarah [laughing]: It's my toy duck. The ring was ME!\nreact Anna laugh\nAnna [laughing]: Then tell your duck to call at three!\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      }
+    },
+    "backgrounds": {
+      "set": {
+        "src": "stories/adventures/v1/ring-ring-duck-v1.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "ring": "stories/adventures/v1/audio/family-edge-v1/54259762dcdf83015900.mp3",
+    "duck": "stories/adventures/v1/audio/family-edge-v1/9edd342e5cadbf144fb4.mp3",
+    "call": "stories/adventures/v1/audio/family-edge-v1/edbed7346e540b72989c.mp3",
+    "bill": "stories/adventures/v1/audio/family-edge-v1/725a433b70ed18902b18.mp3",
+    "quack": "stories/adventures/v1/audio/family-edge-v1/5980c3aa2c903c7ce17e.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "At a toy stall in Chengdu, Sarah has a plan.": "stories/adventures/v1/audio/family-edge-v1/14d5ea4213510f450418.mp3",
+    "Ring, ring! Who will pick up?": "stories/adventures/v1/audio/family-edge-v1/034a4f448f106041014b.mp3",
+    "A call for me? Where can it be?": "stories/adventures/v1/audio/family-edge-v1/3b8d6bb22c283dd70a08.mp3",
+    "A ring on the shelf?": "stories/adventures/v1/audio/family-edge-v1/e2a34f06d5b668e16011.mp3",
+    "A ring by my toe?": "stories/adventures/v1/audio/family-edge-v1/237a6e1cfa7f0c95a822.mp3",
+    "Ring, ring! Say who you are!": "stories/adventures/v1/audio/family-edge-v1/a558b82a9dc8292cbfa8.mp3",
+    "That bill! That back! Is this a quack?": "stories/adventures/v1/audio/family-edge-v1/fafd8f2b98ac0ae34d54.mp3",
+    "Hi, Duck! Is that you?": "stories/adventures/v1/audio/family-edge-v1/e0f593f14f3ebafc5f75.mp3",
+    "Who is it? Give me a clue!": "stories/adventures/v1/audio/family-edge-v1/633ee7c74b2ec520b74b.mp3",
+    "Quack, quack! I can call back!": "stories/adventures/v1/audio/family-edge-v1/bbdccf040af0d2cbf8d7.mp3",
+    "A bill and a back. But what made it ring?": "stories/adventures/v1/audio/family-edge-v1/fba304fba1472a3e60c5.mp3",
+    "No keys. Just a beak!": "stories/adventures/v1/audio/family-edge-v1/5b3f2b56727fb0184004.mp3",
+    "One more ring? Give me a peek!": "stories/adventures/v1/audio/family-edge-v1/2d3ea40f50bbf8dc3514.mp3",
+    "It's my toy duck. The ring was ME!": "stories/adventures/v1/audio/family-edge-v1/4a2c7537400ef760f87b.mp3",
+    "Then tell your duck to call at three!": "stories/adventures/v1/audio/family-edge-v1/5ffca35fd0aea4cc39db.mp3",
+    "Look up high. Look down low.": "stories/adventures/v1/audio/family-edge-v1/31714073bb9c414e9550.mp3",
+    "Say hi. Ask its name.": "stories/adventures/v1/audio/family-edge-v1/e8ffc7a39f919a2ace03.mp3",
+    "Look at the bill. Ask it to ring.": "stories/adventures/v1/audio/family-edge-v1/e78c200c0152bcdbc0a2.mp3"
+  },
+  "dialogueAudio": {
+    "Sarah": {
+      "Ring, ring! Who will pick up?": "stories/adventures/v1/audio/family-edge-v1/034a4f448f106041014b.mp3",
+      "Ring, ring! Say who you are!": "stories/adventures/v1/audio/family-edge-v1/a558b82a9dc8292cbfa8.mp3",
+      "Quack, quack! I can call back!": "stories/adventures/v1/audio/family-edge-v1/bbdccf040af0d2cbf8d7.mp3",
+      "It's my toy duck. The ring was ME!": "stories/adventures/v1/audio/family-edge-v1/4a2c7537400ef760f87b.mp3"
+    },
+    "Anna": {
+      "A call for me? Where can it be?": "stories/adventures/v1/audio/family-edge-v1/3b8d6bb22c283dd70a08.mp3",
+      "A ring on the shelf?": "stories/adventures/v1/audio/family-edge-v1/e2a34f06d5b668e16011.mp3",
+      "A ring by my toe?": "stories/adventures/v1/audio/family-edge-v1/237a6e1cfa7f0c95a822.mp3",
+      "That bill! That back! Is this a quack?": "stories/adventures/v1/audio/family-edge-v1/fafd8f2b98ac0ae34d54.mp3",
+      "Hi, Duck! Is that you?": "stories/adventures/v1/audio/family-edge-v1/e0f593f14f3ebafc5f75.mp3",
+      "Who is it? Give me a clue!": "stories/adventures/v1/audio/family-edge-v1/633ee7c74b2ec520b74b.mp3",
+      "A bill and a back. But what made it ring?": "stories/adventures/v1/audio/family-edge-v1/fba304fba1472a3e60c5.mp3",
+      "No keys. Just a beak!": "stories/adventures/v1/audio/family-edge-v1/5b3f2b56727fb0184004.mp3",
+      "One more ring? Give me a peek!": "stories/adventures/v1/audio/family-edge-v1/2d3ea40f50bbf8dc3514.mp3",
+      "Then tell your duck to call at three!": "stories/adventures/v1/audio/family-edge-v1/5ffca35fd0aea4cc39db.mp3"
+    }
+  }
+}

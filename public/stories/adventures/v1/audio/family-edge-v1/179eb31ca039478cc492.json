@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Tip your head. Ask Anna.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Tip",
+      "offset": 1043330,
+      "duration": 2173750
+    },
+    {
+      "text": "your",
+      "offset": 3353330,
+      "duration": 1494580
+    },
+    {
+      "text": "head",
+      "offset": 4983750,
+      "duration": 4483750
+    },
+    {
+      "text": "Ask",
+      "offset": 18885830,
+      "duration": 3260830
+    },
+    {
+      "text": "Anna",
+      "offset": 22282500,
+      "duration": 4076250
+    }
+  ]
+}

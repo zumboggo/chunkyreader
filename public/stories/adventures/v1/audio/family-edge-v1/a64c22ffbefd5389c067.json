@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "One bow will do. A bow from you!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "One",
+      "offset": 1043330,
+      "duration": 3668330
+    },
+    {
+      "text": "bow",
+      "offset": 4847910,
+      "duration": 2853330
+    },
+    {
+      "text": "will",
+      "offset": 7837080,
+      "duration": 2717500
+    },
+    {
+      "text": "do",
+      "offset": 10690410,
+      "duration": 3940410
+    },
+    {
+      "text": "A",
+      "offset": 24048750,
+      "duration": 1222910
+    },
+    {
+      "text": "bow",
+      "offset": 25407500,
+      "duration": 3125000
+    },
+    {
+      "text": "from",
+      "offset": 28668330,
+      "duration": 2989160
+    },
+    {
+      "text": "you",
+      "offset": 31793330,
+      "duration": 3668330
+    }
+  ]
+}

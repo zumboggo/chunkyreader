@@ -1,0 +1,56 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "I have a bow. I had it all day!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "I",
+      "offset": 1043330,
+      "duration": 1766250
+    },
+    {
+      "text": "have",
+      "offset": 2945830,
+      "duration": 2717500
+    },
+    {
+      "text": "a",
+      "offset": 5798750,
+      "duration": 951250
+    },
+    {
+      "text": "bow",
+      "offset": 6885830,
+      "duration": 4076250
+    },
+    {
+      "text": "I",
+      "offset": 20380410,
+      "duration": 1902080
+    },
+    {
+      "text": "had",
+      "offset": 22418330,
+      "duration": 3125000
+    },
+    {
+      "text": "it",
+      "offset": 25679160,
+      "duration": 1358750
+    },
+    {
+      "text": "all",
+      "offset": 27173750,
+      "duration": 2853330
+    },
+    {
+      "text": "day",
+      "offset": 30162910,
+      "duration": 4076250
+    }
+  ]
+}

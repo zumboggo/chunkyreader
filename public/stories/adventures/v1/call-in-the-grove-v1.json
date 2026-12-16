@@ -1,0 +1,133 @@
+{
+  "format": 2,
+  "id": "call-in-the-grove-v1",
+  "title": "Call in the Grove",
+  "description": "Can Anna catch the little voice in the bamboo?",
+  "version": 1,
+  "cover": "stories/adventures/v1/call-in-the-grove-v1.webp",
+  "castLabel": "Anna & Sarah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/call-in-the-grove-v1.webp",
+    "alt": "Can Anna catch the little voice in the bamboo?"
+  },
+  "notice": "A make-believe day in Chengdu with Anna and Sarah. Read and choose, or listen together.",
+  "focusWords": [
+    "call",
+    "back",
+    "near",
+    "far",
+    "cake"
+  ],
+  "script": "story 2\nscene set\nshow Anna happy left\nshow Sarah curious right\nmove Sarah turn\ncamera wide cut\nlook Anna up\nlook Sarah Anna\nreact Anna point-up\nI: In Chengdu, tall canes arch up in the sun.\nreact Anna wave\nAnna [happy]: Yoo-hoo! Is that you?\nreact Sarah ear-cup\nSarah [curious]: Yoo-hoo! Is that you?\nreact Anna ear-cup\nAnna [curious]: A call comes back. Who is on my track?\nchoice pick1\noption opt0 \"Call out high.\" -> p1b0\noption opt1 \"Call out low.\" -> p1b1\nlabel p1b0\nreact Anna point-up\nAnna [curious]: High in the sky!\nreact Sarah point-up\nSarah [happy]: High in the sky!\ngoto join1\nlabel p1b1\nreact Anna crouch\nAnna [curious]: Low, low, down I go!\nreact Sarah crouch\nSarah [happy]: Low, low, down I go!\ngoto join1\nlabel join1\nreact Anna ear-cup\nAnna [curious]: Same call, same sound. Who is around?\nchoice pick2\noption opt0 \"Look up high.\" -> p2b0\noption opt1 \"Look down low.\" -> p2b1\nlabel p2b0\nlook Anna up\nreact Anna point-up\nAnna [curious]: Up in a tree? Can you see me?\ngoto join2\nlabel p2b1\nlook Anna down\nreact Anna point-down\nAnna [curious]: Down by my feet? Shall we meet?\ngoto join2\nlabel join2\nlook Anna Sarah\nreact Anna wink\nAnna [happy]: I have a test. I like pie best!\nchoice pick3\noption opt0 \"Say it fast.\" -> p3b0\noption opt1 \"Say it slow.\" -> p3b1\nlabel p3b0\nreact Anna nod\nAnna [happy]: Pie, pie, pie!\ngoto join3\nlabel p3b1\nreact Anna reach\nAnna [happy]: One big pie. Oh my, oh my.\ngoto join3\nlabel join3\nreact Sarah shake-head\nSarah [happy]: Cake, cake, cake! I want cake!\nreact Anna laugh\nAnna [laughing]: Aha! My call came back with a snack!\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      }
+    },
+    "backgrounds": {
+      "set": {
+        "src": "stories/adventures/v1/call-in-the-grove-v1.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "call": "stories/adventures/v1/audio/family-edge-v1/edbed7346e540b72989c.mp3",
+    "back": "stories/adventures/v1/audio/family-edge-v1/c664e7d7b9f681b54cdd.mp3",
+    "near": "stories/adventures/v1/audio/family-edge-v1/f3e8d6e39c5666491df6.mp3",
+    "far": "stories/adventures/v1/audio/family-edge-v1/ef035d8ff90e082b46ed.mp3",
+    "cake": "stories/adventures/v1/audio/family-edge-v1/7de5cc2bf7394486bfa6.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "In Chengdu, tall canes arch up in the sun.": "stories/adventures/v1/audio/family-edge-v1/b9927abc487ab545dfdd.mp3",
+    "Yoo-hoo! Is that you?": "stories/adventures/v1/audio/family-edge-v1/62006def4404d8239f14.mp3",
+    "A call comes back. Who is on my track?": "stories/adventures/v1/audio/family-edge-v1/b855aed315c9915c4ef0.mp3",
+    "High in the sky!": "stories/adventures/v1/audio/family-edge-v1/e5d1bc5c0667c3b62f89.mp3",
+    "Low, low, down I go!": "stories/adventures/v1/audio/family-edge-v1/d4a801ac74ccc92f661f.mp3",
+    "Same call, same sound. Who is around?": "stories/adventures/v1/audio/family-edge-v1/68616e8dc0db6d790d32.mp3",
+    "Up in a tree? Can you see me?": "stories/adventures/v1/audio/family-edge-v1/398838939a1b137b2fe1.mp3",
+    "Down by my feet? Shall we meet?": "stories/adventures/v1/audio/family-edge-v1/6d57b78d33d0b1489a36.mp3",
+    "I have a test. I like pie best!": "stories/adventures/v1/audio/family-edge-v1/00b18dc2925ecd0f56d9.mp3",
+    "Pie, pie, pie!": "stories/adventures/v1/audio/family-edge-v1/f1d295ace7a9d7127b05.mp3",
+    "One big pie. Oh my, oh my.": "stories/adventures/v1/audio/family-edge-v1/84df60ebb103eb560613.mp3",
+    "Cake, cake, cake! I want cake!": "stories/adventures/v1/audio/family-edge-v1/088c54456310f587f370.mp3",
+    "Aha! My call came back with a snack!": "stories/adventures/v1/audio/family-edge-v1/ecfbde600d84f8402bab.mp3",
+    "Call out high. Call out low.": "stories/adventures/v1/audio/family-edge-v1/7428ae474662cf406068.mp3",
+    "Look up high. Look down low.": "stories/adventures/v1/audio/family-edge-v1/31714073bb9c414e9550.mp3",
+    "Say it fast. Say it slow.": "stories/adventures/v1/audio/family-edge-v1/c6f75125d008513dec40.mp3"
+  },
+  "dialogueAudio": {
+    "Anna": {
+      "Yoo-hoo! Is that you?": "stories/adventures/v1/audio/family-edge-v1/62006def4404d8239f14.mp3",
+      "A call comes back. Who is on my track?": "stories/adventures/v1/audio/family-edge-v1/b855aed315c9915c4ef0.mp3",
+      "High in the sky!": "stories/adventures/v1/audio/family-edge-v1/e5d1bc5c0667c3b62f89.mp3",
+      "Low, low, down I go!": "stories/adventures/v1/audio/family-edge-v1/d4a801ac74ccc92f661f.mp3",
+      "Same call, same sound. Who is around?": "stories/adventures/v1/audio/family-edge-v1/68616e8dc0db6d790d32.mp3",
+      "Up in a tree? Can you see me?": "stories/adventures/v1/audio/family-edge-v1/398838939a1b137b2fe1.mp3",
+      "Down by my feet? Shall we meet?": "stories/adventures/v1/audio/family-edge-v1/6d57b78d33d0b1489a36.mp3",
+      "I have a test. I like pie best!": "stories/adventures/v1/audio/family-edge-v1/00b18dc2925ecd0f56d9.mp3",
+      "Pie, pie, pie!": "stories/adventures/v1/audio/family-edge-v1/f1d295ace7a9d7127b05.mp3",
+      "One big pie. Oh my, oh my.": "stories/adventures/v1/audio/family-edge-v1/84df60ebb103eb560613.mp3",
+      "Aha! My call came back with a snack!": "stories/adventures/v1/audio/family-edge-v1/ecfbde600d84f8402bab.mp3"
+    },
+    "Sarah": {
+      "Yoo-hoo! Is that you?": "stories/adventures/v1/audio/family-edge-v1/62006def4404d8239f14.mp3",
+      "High in the sky!": "stories/adventures/v1/audio/family-edge-v1/e5d1bc5c0667c3b62f89.mp3",
+      "Low, low, down I go!": "stories/adventures/v1/audio/family-edge-v1/d4a801ac74ccc92f661f.mp3",
+      "Cake, cake, cake! I want cake!": "stories/adventures/v1/audio/family-edge-v1/088c54456310f587f370.mp3"
+    }
+  }
+}

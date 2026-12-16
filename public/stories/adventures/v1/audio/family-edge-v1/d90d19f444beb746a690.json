@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "My bow is red. It's on my head!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "My",
+      "offset": 1043330,
+      "duration": 2853330
+    },
+    {
+      "text": "bow",
+      "offset": 4032500,
+      "duration": 3396660
+    },
+    {
+      "text": "is",
+      "offset": 7565410,
+      "duration": 2037910
+    },
+    {
+      "text": "red",
+      "offset": 9739160,
+      "duration": 4347910
+    },
+    {
+      "text": "It's",
+      "offset": 23505410,
+      "duration": 2581660
+    },
+    {
+      "text": "on",
+      "offset": 26222910,
+      "duration": 2037910
+    },
+    {
+      "text": "my",
+      "offset": 28396660,
+      "duration": 2037910
+    },
+    {
+      "text": "head",
+      "offset": 30570830,
+      "duration": 4755410
+    }
+  ]
+}

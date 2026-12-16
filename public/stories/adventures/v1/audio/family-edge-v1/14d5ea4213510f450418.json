@@ -1,0 +1,61 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "At a toy stall in Chengdu, Sarah has a plan.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "At",
+      "offset": 1043330,
+      "duration": 1766250
+    },
+    {
+      "text": "a",
+      "offset": 2945830,
+      "duration": 543330
+    },
+    {
+      "text": "toy",
+      "offset": 3625000,
+      "duration": 2309580
+    },
+    {
+      "text": "stall",
+      "offset": 6070830,
+      "duration": 2853330
+    },
+    {
+      "text": "in",
+      "offset": 9059580,
+      "duration": 1087080
+    },
+    {
+      "text": "Chengdu",
+      "offset": 10282500,
+      "duration": 5706660
+    },
+    {
+      "text": "Sarah",
+      "offset": 18434580,
+      "duration": 3125000
+    },
+    {
+      "text": "has",
+      "offset": 21695830,
+      "duration": 1902080
+    },
+    {
+      "text": "a",
+      "offset": 23733750,
+      "duration": 543330
+    },
+    {
+      "text": "plan",
+      "offset": 24412910,
+      "duration": 5706660
+    }
+  ]
+}

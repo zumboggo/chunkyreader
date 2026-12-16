@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "One bow up high. Two bows down low!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "One",
+      "offset": 1043330,
+      "duration": 3668330
+    },
+    {
+      "text": "bow",
+      "offset": 4847910,
+      "duration": 2853330
+    },
+    {
+      "text": "up",
+      "offset": 7837080,
+      "duration": 1902080
+    },
+    {
+      "text": "high",
+      "offset": 9875000,
+      "duration": 4212080
+    },
+    {
+      "text": "Two",
+      "offset": 23505410,
+      "duration": 2989160
+    },
+    {
+      "text": "bows",
+      "offset": 26630410,
+      "duration": 3804160
+    },
+    {
+      "text": "down",
+      "offset": 30570830,
+      "duration": 3940410
+    },
+    {
+      "text": "low",
+      "offset": 34646660,
+      "duration": 4076250
+    }
+  ]
+}

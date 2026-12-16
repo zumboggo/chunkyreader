@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "On a Chengdu stage, Anna starts a show.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "On",
+      "offset": 1043330,
+      "duration": 1766250
+    },
+    {
+      "text": "a",
+      "offset": 2945830,
+      "duration": 543330
+    },
+    {
+      "text": "Chengdu",
+      "offset": 3625000,
+      "duration": 3940410
+    },
+    {
+      "text": "stage",
+      "offset": 7701250,
+      "duration": 5162910
+    },
+    {
+      "text": "Anna",
+      "offset": 14630410,
+      "duration": 2445830
+    },
+    {
+      "text": "starts",
+      "offset": 17212080,
+      "duration": 3668330
+    },
+    {
+      "text": "a",
+      "offset": 21016250,
+      "duration": 543330
+    },
+    {
+      "text": "show",
+      "offset": 21695830,
+      "duration": 5434580
+    }
+  ]
+}

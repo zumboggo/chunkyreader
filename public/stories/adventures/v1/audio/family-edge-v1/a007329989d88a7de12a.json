@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Look out! One more is on its way!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Look",
+      "offset": 1043330,
+      "duration": 3125000
+    },
+    {
+      "text": "out",
+      "offset": 4304160,
+      "duration": 3940410
+    },
+    {
+      "text": "One",
+      "offset": 17798750,
+      "duration": 3260830
+    },
+    {
+      "text": "more",
+      "offset": 21195830,
+      "duration": 2989160
+    },
+    {
+      "text": "is",
+      "offset": 24320830,
+      "duration": 2037910
+    },
+    {
+      "text": "on",
+      "offset": 26494580,
+      "duration": 2173750
+    },
+    {
+      "text": "its",
+      "offset": 28804160,
+      "duration": 1902080
+    },
+    {
+      "text": "way",
+      "offset": 30842500,
+      "duration": 4076250
+    }
+  ]
+}

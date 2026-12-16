@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Stay still. Stay still. I think I will.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Stay",
+      "offset": 1043330,
+      "duration": 4483750
+    },
+    {
+      "text": "still",
+      "offset": 5662910,
+      "duration": 5570830
+    },
+    {
+      "text": "Stay",
+      "offset": 20652080,
+      "duration": 4483750
+    },
+    {
+      "text": "still",
+      "offset": 25271660,
+      "duration": 5570830
+    },
+    {
+      "text": "I",
+      "offset": 40217500,
+      "duration": 1902080
+    },
+    {
+      "text": "think",
+      "offset": 42255410,
+      "duration": 3125000
+    },
+    {
+      "text": "I",
+      "offset": 45516250,
+      "duration": 1358750
+    },
+    {
+      "text": "will",
+      "offset": 47010830,
+      "duration": 4347910
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Look up. Look down.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Look",
+      "offset": 1043330,
+      "duration": 2717500
+    },
+    {
+      "text": "up",
+      "offset": 3896660,
+      "duration": 3668330
+    },
+    {
+      "text": "Look",
+      "offset": 16983750,
+      "duration": 2853330
+    },
+    {
+      "text": "down",
+      "offset": 19972910,
+      "duration": 5162910
+    }
+  ]
+}

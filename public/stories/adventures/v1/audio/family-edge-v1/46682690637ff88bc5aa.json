@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "That bit was new. What did you do?",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "That",
+      "offset": 1043330,
+      "duration": 3532500
+    },
+    {
+      "text": "bit",
+      "offset": 4712080,
+      "duration": 2309580
+    },
+    {
+      "text": "was",
+      "offset": 7157500,
+      "duration": 2173750
+    },
+    {
+      "text": "new",
+      "offset": 9467500,
+      "duration": 4076250
+    },
+    {
+      "text": "What",
+      "offset": 22962080,
+      "duration": 2581660
+    },
+    {
+      "text": "did",
+      "offset": 25679160,
+      "duration": 1766250
+    },
+    {
+      "text": "you",
+      "offset": 27581660,
+      "duration": 1494580
+    },
+    {
+      "text": "do",
+      "offset": 29212080,
+      "duration": 3532500
+    }
+  ]
+}

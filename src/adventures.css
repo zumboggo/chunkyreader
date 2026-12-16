@@ -44,3 +44,13 @@
   opacity: .52;
   pointer-events: none;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .story-stage .cartoon-actor[data-response="dance-hop"] {
+    animation: story-dance-hop 1.35s ease-in-out both;
+  }
+  @keyframes story-dance-hop {
+    0%, 23%, 85%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12%); }
+  }
+}

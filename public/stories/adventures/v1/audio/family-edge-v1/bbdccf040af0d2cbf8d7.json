@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Quack, quack! I can call back!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Quack",
+      "offset": 1043330,
+      "duration": 5027080
+    },
+    {
+      "text": "quack",
+      "offset": 8923750,
+      "duration": 5706660
+    },
+    {
+      "text": "I",
+      "offset": 24048750,
+      "duration": 1902080
+    },
+    {
+      "text": "can",
+      "offset": 26087080,
+      "duration": 2309580
+    },
+    {
+      "text": "call",
+      "offset": 28532500,
+      "duration": 3260830
+    },
+    {
+      "text": "back",
+      "offset": 31929160,
+      "duration": 4755410
+    }
+  ]
+}
