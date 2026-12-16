@@ -2,10 +2,10 @@
 export const ACTING_VERSION=7;
 export const CHARACTER_OPTIONS={age:['child','teen','adult','elder'],hair:['layered','side-part','long','bob','cropped','tousled','bun','swept','ponytail'],glasses:['none','round'],outfit:['uniform','teacher','tunic','robe','workshirt','cardigan','suit'],hairBow:['#b976a8','#d95855'],face:['child','default','oval','round','angular','lean','broad','scrappy','spirited'],eyes:['default','keen','gentle','narrow'],facialHair:['none','full']};
 export const EMOTIONS=['neutral','happy','worried','sad','angry','surprised','curious','confused','skeptical','embarrassed','relieved','determined','shocked','laughing','excited','scared','frustrated','proud','pleading','disappointed'];
-export const PROPS=['none','phone','sword','bow','lance','rubber-duck','pool-noodle'];
-export const RESTS=['arms-crossed','kneeling','crouched','sheltered','relaxed','attentive','guarded','downcast'];
+export const PROPS=['none','open-book','shut-book','phone','sword','bow','lance','rubber-duck','pool-noodle'];
+export const RESTS=['peer-down','still','head-tip','arms-crossed','kneeling','crouched','sheltered','relaxed','attentive','guarded','downcast'];
 export const TALKS=['cross-arms','phone-talk','phone-shout','explain','reassure','question','insist','hesitant','celebrate','shock','laugh','rage','excited','scared','facepalm','proud','plead','disappointed'];
-export const RESPONSES=['wince','support','brace','cross-arms','lance-threat','kneel','crouch','duck','cover-head','phone-talk','phone-shout','sword-strike','draw-bow','cast-beam','nod','shake-head','shrug','point','wave','recoil','laugh','sigh','bow','cheer','reach','cower','stumble','strike','block','dodge','shock','rage','excited','scared','facepalm','proud','plead','disappointed'];
+export const RESPONSES=['paw-roar','ear-cup','nose-twitch','wink','point-up','point-down','wince','support','brace','cross-arms','lance-threat','kneel','crouch','duck','cover-head','phone-talk','phone-shout','sword-strike','draw-bow','cast-beam','nod','shake-head','shrug','point','wave','recoil','laugh','sigh','bow','cheer','reach','cower','stumble','strike','block','dodge','shock','rage','excited','scared','facepalm','proud','plead','disappointed'];
 /** Explicit outcomes: choreography never rolls a result or changes the literary plot. */
 export const ACTIONS={
  'mounted-charge':{paired:false,actor:'mounted-charge',prop:'lance',description:'Ride a visible horse forward with a levelled lance in one finite charge. The horse is shown for this action caption only; no impact or fall is implied.'},
@@ -59,6 +59,16 @@ const crouched={bodyDrop:80,leftFootX:18,rightFootX:-18,leftBend:-1,rightBend:1,
 const sheltered={...crouched,bodyDrop:95,torso:12,head:18,leftUpperArm:-160,leftForearm:-20,rightUpperArm:160,rightForearm:20};
 const crossed={head:7,torso:3,leftUpperArm:-40,leftForearm:-85,leftHand:15,rightUpperArm:40,rightForearm:90,rightHand:-15};
 export const POSES={
+ 'peer-down':{head:24,torso:14,bodyDrop:18,rightForearm:-18},
+ still:{},
+ 'head-tip':{head:36},
+ 'book-hold':{rightUpperArm:20,rightForearm:17,rightHand:-37},
+ 'paw-roar':{torso:14,head:-12,leftUpperArm:52,leftForearm:105,rightUpperArm:-52,rightForearm:-105},
+ 'ear-cup':{head:-16,rightUpperArm:-40,rightForearm:-150},
+ 'nose-twitch':{head:14,rightUpperArm:54,rightForearm:146},
+ wink:{head:14},
+ 'point-down':{torso:14,head:16,rightUpperArm:-28,rightForearm:-8},
+ 'point-up':{head:-15,rightUpperArm:-118,rightForearm:-23},
  'mounted-charge':{torso:9,head:-4,rightUpperArm:-75,rightForearm:-15,rightHand:180,leftUpperArm:-10,leftForearm:-70},
  wince:{torso:14,head:13,leftUpperArm:12,leftForearm:-90,rightUpperArm:5,rightForearm:-30},
  support:{torso:8,head:5,rightUpperArm:-55,rightForearm:-25,leftForearm:25},

@@ -44,7 +44,7 @@ export function compileStory(source,assets={}) {
   if(version===2&&(m=s.match(new RegExp(`^(express|look) (${id}) (${id})$`)))){
    if(!assets.characters?.[m[2]])error(line,'Unknown actor');
    if(m[1]==='express'&&!EMOTIONS.includes(m[3]))error(line,'Unknown emotion '+m[3]);
-   if(m[1]==='look'&&!['auto','front','away','down'].includes(m[3])&&(!assets.characters?.[m[3]]||m[2]===m[3]))error(line,'Look needs another character or auto/front/away/down');
+   if(m[1]==='look'&&!['auto','front','away','up','down'].includes(m[3])&&(!assets.characters?.[m[3]]||m[2]===m[3]))error(line,'Look needs another character or auto/front/away/down');
    add({type:m[1],actor:m[2],value:m[3]},line);continue;
   }
   if(version===2&&(m=s.match(new RegExp(`^activity (${id}) eat (steady|eager)$`)))){
@@ -120,7 +120,7 @@ export function compileStory(source,assets={}) {
   const incoming=nodes.map(()=>[]);nodes.forEach((_,i)=>edges(i).forEach(j=>incoming[j].push(i)));
   const cache=new Map();
   const after=i=>{if(cache.has(i))return cache.get(i);const parents=incoming[i].map(after);let visible=parents.length?new Map([...parents[0]].filter(([a,pos])=>parents.every(p=>p.get(a)===pos))):new Map();const n=nodes[i];
-   if((['act','perform','prop','express','look','activity','scroll'].includes(n.type)||n.type==='camera'&&['two','action','listener'].includes(n.shot))){for(const a of [n.actor,n.targetActor,n.otherActor,n.type==='look'&&!['auto','front','away','down'].includes(n.value)?n.value:null].filter(Boolean))if(!visible.has(a))error(n.line,'Show '+a+' in a distinct position on every path before this action');}
+   if((['act','perform','prop','express','look','activity','scroll'].includes(n.type)||n.type==='camera'&&['two','action','listener'].includes(n.shot))){for(const a of [n.actor,n.targetActor,n.otherActor,n.type==='look'&&!['auto','front','away','up','down'].includes(n.value)?n.value:null].filter(Boolean))if(!visible.has(a))error(n.line,'Show '+a+' in a distinct position on every path before this action');}
    if(n.type==='scroll'&&n.actor&&assets.backgrounds?.[visible.get('@background')]?.loop!=='mirror')error(n.line,'Scrolling requires the current background to declare loop: mirror');
    if(n.type==='ensemble')visible=new Map([...visible].filter(([a])=>a==='@background'||n.actors.includes(a)));
    if(n.type==='scene')visible=new Map([['@background',n.asset]]);

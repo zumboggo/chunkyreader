@@ -1,3 +1,4 @@
+import { ADVENTURES } from './adventures'
 import { rememberStoryVisit } from './storyResume'
 import {useEffect, useMemo, useRef, useState} from 'react'
 import {compileStory, replayStory, advanceStory, type StoryPackage} from './story2/engine/story-engine.js'
@@ -21,7 +22,7 @@ function loadSave(id:string):Save|undefined {
 }
 export function AdventureReader({id,onBack,onComplete,resume=false}:{id:string;resume?:boolean;onBack:()=>void;onComplete:()=>void}) {
  const [pack,setPack]=useState<Adventure>();const [error,setError]=useState(false)
- useEffect(()=>{const c=new AbortController();fetch(assetUrl(`stories/adventures/v1/${id}.json`),{signal:c.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(p=>{for(const bg of Object.values(p.assets.backgrounds) as {src:string}[])bg.src=assetUrl(bg.src);for(const c of Object.values(p.assets.characters) as {expressions:Record<string,{src:string}>}[])for(const a of Object.values(c.expressions))a.src=assetUrl(a.src.replace(/leah-baby-(neutral|happy|curious|sad|proud)\.svg$/, 'leah-baby-v2-$1.svg'));setPack(p)}).catch(()=>{if(!c.signal.aborted)setError(true)});return()=>c.abort()},[id])
+ useEffect(()=>{const c=new AbortController();fetch(assetUrl(`stories/adventures/v1/${ADVENTURES.find(item=>item.id===id)?.edition || id}.json`),{signal:c.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(p=>{for(const bg of Object.values(p.assets.backgrounds) as {src:string}[])bg.src=assetUrl(bg.src);for(const c of Object.values(p.assets.characters) as {expressions:Record<string,{src:string}>}[])for(const a of Object.values(c.expressions))a.src=assetUrl(a.src.replace(/leah-baby-(neutral|happy|curious|sad|proud)\.svg$/, 'leah-baby-v2-$1.svg'));setPack(p)}).catch(()=>{if(!c.signal.aborted)setError(true)});return()=>c.abort()},[id])
  if(error)return <section className="adventure-gate"><h1>Let’s try again</h1><p>The story could not load. Please reconnect and open it again.</p><button onClick={onBack}>Back to Stories</button></section>
  if(!pack)return <section className="adventure-gate"><p>Opening your adventure…</p><button onClick={onBack}>Back to Stories</button></section>
  return <AdventurePlayer key={id} pack={pack} resume={resume} onBack={onBack} onComplete={onComplete}/>
@@ -45,7 +46,7 @@ function AdventurePlayer({pack,onBack,onComplete,resume}:{pack:Adventure;resume:
  // Narration runs only on entering a beat, never from a render or retry.
  // eslint-disable-next-line react-hooks/exhaustive-deps
  },[phase,word,steps,mode])
- useEffect(()=>{if(phase!=='story'||!state||!root.current)return;if(skipResumeMotion.current){skipResumeMotion.current=false;return}const element=root.current;const controller=new AbortController();motion.current=controller;void playSceneMotion(root.current,state.cues||[],current,reduced||paused,setResponses,controller.signal);return()=>{controller.abort();element.getAnimations({subtree:true}).forEach(a=>a.cancel())}
+ useEffect(()=>{if(phase!=='story'||!state||!root.current)return;setResponses({});if(skipResumeMotion.current){skipResumeMotion.current=false;return}const element=root.current;const controller=new AbortController();motion.current=controller;void playSceneMotion(root.current,state.cues||[],current,reduced||paused,setResponses,controller.signal);return()=>{controller.abort();element.getAnimations({subtree:true}).forEach(a=>a.cancel())}
  // Each beat owns its cancellable finite motion.
  // eslint-disable-next-line react-hooks/exhaustive-deps
  },[phase,state,reduced,paused])
