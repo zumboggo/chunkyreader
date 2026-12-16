@@ -1,0 +1,46 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Dear little pal, what can it be?",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Dear",
+      "offset": 1043330,
+      "duration": 3396660
+    },
+    {
+      "text": "little",
+      "offset": 4576250,
+      "duration": 3125000
+    },
+    {
+      "text": "pal",
+      "offset": 7837080,
+      "duration": 4347910
+    },
+    {
+      "text": "what",
+      "offset": 15037910,
+      "duration": 2173750
+    },
+    {
+      "text": "can",
+      "offset": 17347910,
+      "duration": 1902080
+    },
+    {
+      "text": "it",
+      "offset": 19385830,
+      "duration": 1494580
+    },
+    {
+      "text": "be",
+      "offset": 21016250,
+      "duration": 2989160
+    }
+  ]
+}

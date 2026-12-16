@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "I grin. You grin, too!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "I",
+      "offset": 1043330,
+      "duration": 2037910
+    },
+    {
+      "text": "grin",
+      "offset": 3217500,
+      "duration": 5298750
+    },
+    {
+      "text": "You",
+      "offset": 17934580,
+      "duration": 2581660
+    },
+    {
+      "text": "grin",
+      "offset": 20652080,
+      "duration": 4619580
+    },
+    {
+      "text": "too",
+      "offset": 27717500,
+      "duration": 4076250
+    }
+  ]
+}

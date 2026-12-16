@@ -1,4 +1,7 @@
 export const ADVENTURES = [
+  {id:"the-pond-pal-v1",title:"The Pond Pal",description:"Who waves back in a Chengdu park?",cover:"the-pond-pal-v1.webp"},
+  {id:"the-mask-game-v1",title:"The Mask Game",description:"A big old mask gives Sarah an idea at a Chengdu museum.",cover:"the-mask-game-v1.webp"},
+  {id:"who-said-roar-v1",title:"Who Said Roar?",description:"A very small roar hides in a Chengdu library.",cover:"who-said-roar-v1.webp"},
   {id:'the-red-sock-v1',title:'The Red Sock',description:'One red sock is gone. Can a cat help?',cover:'family-box-boat.webp'},
   {id:'tap-tap-v1',title:'Tap, Tap!',description:'A tap at the door. Who can it be?',cover:'leah-toy-garden.webp'},
   {id:'the-red-cup-v1',title:'The Red Cup',description:'A cup tips over. What is in it?',cover:'family-red-hen.webp'},

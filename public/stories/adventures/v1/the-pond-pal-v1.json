@@ -1,0 +1,132 @@
+{
+  "format": 2,
+  "id": "the-pond-pal-v1",
+  "title": "The Pond Pal",
+  "description": "Who waves back in a Chengdu park?",
+  "version": 1,
+  "cover": "stories/adventures/v1/the-pond-pal-v1.webp",
+  "castLabel": "Anna & Sarah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/the-pond-pal-v1.webp",
+    "alt": "Who waves back in a Chengdu park?"
+  },
+  "notice": "A make-believe day in Chengdu with Anna and Sarah. Read and choose, or listen together.",
+  "focusWords": [
+    "pond",
+    "pal",
+    "wave",
+    "grin",
+    "chin"
+  ],
+  "script": "story 2\nscene set\nshow Anna happy left\nshow Sarah curious right\ncamera wide cut\nI: At a park in Chengdu, Sarah looks in a pond.\nSarah [happy]: Peek at you! I see a shoe!\nAnna [curious]: Can she see you? What will she do?\nchoice pick1\noption opt0 \"Wave at her.\" -> p1b0\noption opt1 \"Nod at her.\" -> p1b1\nlabel p1b0\nreact Sarah wave\nSarah [happy]: I wave. You wave, too!\ngoto join1\nlabel p1b1\nreact Sarah nod\nSarah [happy]: I nod. You nod, too!\ngoto join1\nlabel join1\nAnna [curious]: Do what you do. Will she do it, too?\nchoice pick2\noption opt0 \"Give a grin.\" -> p2b0\noption opt1 \"Dip down low.\" -> p2b1\nlabel p2b0\nexpress Sarah happy\nSarah [happy]: I grin. You grin, too!\ngoto join2\nlabel p2b1\nreact Sarah crouch\nSarah [curious]: I dip. You dip, too!\ngoto join2\nlabel join2\nAnna [curious]: Two pink lips. One small chin.\ncamera listener Sarah cut\nSarah [curious]: I know that chin. I know that grin!\ncamera wide cut\nchoice pick3\noption opt0 \"Ask her name.\" -> p3b0\noption opt1 \"Take a peek.\" -> p3b1\nlabel p3b0\nreact Sarah point\nSarah [curious]: Is your name Sarah, too?\ngoto join3\nlabel p3b1\nreact Anna crouch\nAnna [curious]: Now I see a pal in pink!\ngoto join3\nlabel join3\nSarah [laughing]: That pal is me! And Anna makes two!\nreact Sarah wave\nreact Anna wave\nAnna [happy]: One pond, one sky. Two pals wave bye!\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      }
+    },
+    "backgrounds": {
+      "set": {
+        "src": "stories/adventures/v1/the-pond-pal-v1.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "pond": "stories/adventures/v1/audio/family-edge-v1/41695fc45ed442d16d22.mp3",
+    "pal": "stories/adventures/v1/audio/family-edge-v1/c6e722f57f3891af2084.mp3",
+    "wave": "stories/adventures/v1/audio/family-edge-v1/769740efb8091bc59f2e.mp3",
+    "grin": "stories/adventures/v1/audio/family-edge-v1/b8d96bfca356d87a86a7.mp3",
+    "chin": "stories/adventures/v1/audio/family-edge-v1/95fef14b60476b437f39.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "At a park in Chengdu, Sarah looks in a pond.": "stories/adventures/v1/audio/family-edge-v1/d867d3d38eee6e19a2d3.mp3",
+    "Peek at you! I see a shoe!": "stories/adventures/v1/audio/family-edge-v1/554b355bda8384dd7c1d.mp3",
+    "Can she see you? What will she do?": "stories/adventures/v1/audio/family-edge-v1/95eb8c57a6826654bad0.mp3",
+    "I wave. You wave, too!": "stories/adventures/v1/audio/family-edge-v1/348dfbb2eee60ba33230.mp3",
+    "I nod. You nod, too!": "stories/adventures/v1/audio/family-edge-v1/559a2477249b4121d48b.mp3",
+    "Do what you do. Will she do it, too?": "stories/adventures/v1/audio/family-edge-v1/22f4807947bfec7d9d3d.mp3",
+    "I grin. You grin, too!": "stories/adventures/v1/audio/family-edge-v1/82fe8aecd227883a31de.mp3",
+    "I dip. You dip, too!": "stories/adventures/v1/audio/family-edge-v1/eb12503fc8e5bbda9849.mp3",
+    "Two pink lips. One small chin.": "stories/adventures/v1/audio/family-edge-v1/bf7478a94b59689d1b46.mp3",
+    "I know that chin. I know that grin!": "stories/adventures/v1/audio/family-edge-v1/828124dd1393e73f551b.mp3",
+    "Is your name Sarah, too?": "stories/adventures/v1/audio/family-edge-v1/2d1267499000b05d87a1.mp3",
+    "Now I see a pal in pink!": "stories/adventures/v1/audio/family-edge-v1/7620d80a57c0f70d8c1a.mp3",
+    "That pal is me! And Anna makes two!": "stories/adventures/v1/audio/family-edge-v1/abd0f5c1a0ffa90e0499.mp3",
+    "One pond, one sky. Two pals wave bye!": "stories/adventures/v1/audio/family-edge-v1/09d6b15287572c590a3f.mp3",
+    "Wave at her. Nod at her.": "stories/adventures/v1/audio/family-edge-v1/bd44f990ccfc37ee2aa9.mp3",
+    "Give a grin. Dip down low.": "stories/adventures/v1/audio/family-edge-v1/ac79ce95f8793ec236ba.mp3",
+    "Ask her name. Take a peek.": "stories/adventures/v1/audio/family-edge-v1/fd044b7b7b21f1ad0fe2.mp3"
+  },
+  "dialogueAudio": {
+    "Sarah": {
+      "Peek at you! I see a shoe!": "stories/adventures/v1/audio/family-edge-v1/554b355bda8384dd7c1d.mp3",
+      "I wave. You wave, too!": "stories/adventures/v1/audio/family-edge-v1/348dfbb2eee60ba33230.mp3",
+      "I nod. You nod, too!": "stories/adventures/v1/audio/family-edge-v1/559a2477249b4121d48b.mp3",
+      "I grin. You grin, too!": "stories/adventures/v1/audio/family-edge-v1/82fe8aecd227883a31de.mp3",
+      "I dip. You dip, too!": "stories/adventures/v1/audio/family-edge-v1/eb12503fc8e5bbda9849.mp3",
+      "I know that chin. I know that grin!": "stories/adventures/v1/audio/family-edge-v1/828124dd1393e73f551b.mp3",
+      "Is your name Sarah, too?": "stories/adventures/v1/audio/family-edge-v1/2d1267499000b05d87a1.mp3",
+      "That pal is me! And Anna makes two!": "stories/adventures/v1/audio/family-edge-v1/abd0f5c1a0ffa90e0499.mp3"
+    },
+    "Anna": {
+      "Can she see you? What will she do?": "stories/adventures/v1/audio/family-edge-v1/95eb8c57a6826654bad0.mp3",
+      "Do what you do. Will she do it, too?": "stories/adventures/v1/audio/family-edge-v1/22f4807947bfec7d9d3d.mp3",
+      "Two pink lips. One small chin.": "stories/adventures/v1/audio/family-edge-v1/bf7478a94b59689d1b46.mp3",
+      "Now I see a pal in pink!": "stories/adventures/v1/audio/family-edge-v1/7620d80a57c0f70d8c1a.mp3",
+      "One pond, one sky. Two pals wave bye!": "stories/adventures/v1/audio/family-edge-v1/09d6b15287572c590a3f.mp3"
+    }
+  }
+}

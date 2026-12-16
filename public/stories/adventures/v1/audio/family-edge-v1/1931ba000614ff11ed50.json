@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Look at the eyes. Look at the grin.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Look",
+      "offset": 1043330,
+      "duration": 2445830
+    },
+    {
+      "text": "at",
+      "offset": 3625000,
+      "duration": 1087080
+    },
+    {
+      "text": "the",
+      "offset": 4847910,
+      "duration": 1222910
+    },
+    {
+      "text": "eyes",
+      "offset": 6206660,
+      "duration": 6250000
+    },
+    {
+      "text": "Look",
+      "offset": 21875000,
+      "duration": 2445830
+    },
+    {
+      "text": "at",
+      "offset": 24456660,
+      "duration": 1087080
+    },
+    {
+      "text": "the",
+      "offset": 25679160,
+      "duration": 951250
+    },
+    {
+      "text": "grin",
+      "offset": 26766250,
+      "duration": 5027080
+    }
+  ]
+}

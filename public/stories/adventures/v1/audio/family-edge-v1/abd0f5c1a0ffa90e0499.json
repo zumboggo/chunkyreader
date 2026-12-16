@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "That pal is me! And Anna makes two!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "That",
+      "offset": 1043330,
+      "duration": 3396660
+    },
+    {
+      "text": "pal",
+      "offset": 4576250,
+      "duration": 3804160
+    },
+    {
+      "text": "is",
+      "offset": 8516250,
+      "duration": 2037910
+    },
+    {
+      "text": "me",
+      "offset": 10690410,
+      "duration": 3532500
+    },
+    {
+      "text": "And",
+      "offset": 23641250,
+      "duration": 2853330
+    },
+    {
+      "text": "Anna",
+      "offset": 26630410,
+      "duration": 3396660
+    },
+    {
+      "text": "makes",
+      "offset": 30162910,
+      "duration": 4347910
+    },
+    {
+      "text": "two",
+      "offset": 34646660,
+      "duration": 4076250
+    }
+  ]
+}

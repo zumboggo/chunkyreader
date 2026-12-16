@@ -1,0 +1,132 @@
+{
+  "format": 2,
+  "id": "who-said-roar-v1",
+  "title": "Who Said Roar?",
+  "description": "A very small roar hides in a Chengdu library.",
+  "version": 1,
+  "cover": "stories/adventures/v1/who-said-roar-v1.webp",
+  "castLabel": "Anna & Sarah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/who-said-roar-v1.webp",
+    "alt": "A very small roar hides in a Chengdu library."
+  },
+  "notice": "A make-believe day in Chengdu with Anna and Sarah. Read and choose, or listen together.",
+  "focusWords": [
+    "book",
+    "roar",
+    "paw",
+    "jaw",
+    "me"
+  ],
+  "script": "story 2\nscene set\nshow Anna happy left\nshow Sarah curious right\ncamera wide cut\nI: In a Chengdu library, Anna has a book on her knee.\nAnna [happy]: A paw! A jaw! A big cat I saw!\nSarah [curious]: Roar.\nAnna [curious]: A roar? In here? Was it far or near?\nchoice pick1\noption opt0 \"Look up high.\" -> p1b0\noption opt1 \"Look down low.\" -> p1b1\nlabel p1b0\nreact Anna point\nAnna [curious]: Up by the shelf? No cat up here.\ngoto join1\nlabel p1b1\nreact Anna crouch\nAnna [curious]: Down by my feet? No cat down here.\ngoto join1\nlabel join1\nSarah [curious]: Roar.\nchoice pick2\noption opt0 \"Shut the book.\" -> p2b0\noption opt1 \"Peek at the page.\" -> p2b1\nlabel p2b0\nreact Anna reach\nAnna [curious]: Shut it tight. No cat in sight.\ngoto join2\nlabel p2b1\nreact Anna point\nAnna [curious]: A big cat there. But all I hear...\ngoto join2\nlabel join2\nSarah [happy]: Roar!\ncamera listener Anna cut\nAnna [curious]: That roar! That roar! I heard it before!\ncamera wide cut\nchoice pick3\noption opt0 \"Ask the cat.\" -> p3b0\noption opt1 \"Ask your pal.\" -> p3b1\nlabel p3b0\nreact Anna point\nAnna [curious]: Cat on the page, did you roar at me?\ngoto join3\nlabel p3b1\nreact Anna nod\nAnna [curious]: Dear little pal, what can it be?\ngoto join3\nlabel join3\nSarah [laughing]: No paw! No fur! Just me and my GRRR!\nAnna [happy]: You do the roar. I'll read some more.\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      }
+    },
+    "backgrounds": {
+      "set": {
+        "src": "stories/adventures/v1/who-said-roar-v1.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "book": "stories/adventures/v1/audio/family-edge-v1/ee1b2dc9ce414800ba3b.mp3",
+    "roar": "stories/adventures/v1/audio/family-edge-v1/28d4e5746b49692fbf0e.mp3",
+    "paw": "stories/adventures/v1/audio/family-edge-v1/e0a18cfa00b0cdef2a8d.mp3",
+    "jaw": "stories/adventures/v1/audio/family-edge-v1/f4f7202023f97345bc03.mp3",
+    "me": "stories/adventures/v1/audio/family-edge-v1/fd5eefe56b7865b6b5da.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "In a Chengdu library, Anna has a book on her knee.": "stories/adventures/v1/audio/family-edge-v1/2bae1f42e2fb5d40fe20.mp3",
+    "A paw! A jaw! A big cat I saw!": "stories/adventures/v1/audio/family-edge-v1/67cc6cc9df73795cc024.mp3",
+    "Roar.": "stories/adventures/v1/audio/family-edge-v1/87b715c53e11c5ee2325.mp3",
+    "A roar? In here? Was it far or near?": "stories/adventures/v1/audio/family-edge-v1/d144c1aee6d4b703fd84.mp3",
+    "Up by the shelf? No cat up here.": "stories/adventures/v1/audio/family-edge-v1/c407b2b1f6742e7b2d8d.mp3",
+    "Down by my feet? No cat down here.": "stories/adventures/v1/audio/family-edge-v1/6e0b10a8f9c5b48ef8f5.mp3",
+    "Shut it tight. No cat in sight.": "stories/adventures/v1/audio/family-edge-v1/783426f9038769a01e27.mp3",
+    "A big cat there. But all I hear...": "stories/adventures/v1/audio/family-edge-v1/4467e0f233cf156678d9.mp3",
+    "Roar!": "stories/adventures/v1/audio/family-edge-v1/003cd81b8cb5e1c8434a.mp3",
+    "That roar! That roar! I heard it before!": "stories/adventures/v1/audio/family-edge-v1/f6bc924f93bce374d50f.mp3",
+    "Cat on the page, did you roar at me?": "stories/adventures/v1/audio/family-edge-v1/0234ab5b554db3dd3873.mp3",
+    "Dear little pal, what can it be?": "stories/adventures/v1/audio/family-edge-v1/cad567c9ee6d4cdc24c6.mp3",
+    "No paw! No fur! Just me and my GRRR!": "stories/adventures/v1/audio/family-edge-v1/41fb0e8f89c6e9d1f3e0.mp3",
+    "You do the roar. I'll read some more.": "stories/adventures/v1/audio/family-edge-v1/73725fe364f7ab9314c0.mp3",
+    "Look up high. Look down low.": "stories/adventures/v1/audio/family-edge-v1/31714073bb9c414e9550.mp3",
+    "Shut the book. Peek at the page.": "stories/adventures/v1/audio/family-edge-v1/9c748acf0f385ca50078.mp3",
+    "Ask the cat. Ask your pal.": "stories/adventures/v1/audio/family-edge-v1/de5c3c7c3f3ec7beb106.mp3"
+  },
+  "dialogueAudio": {
+    "Anna": {
+      "A paw! A jaw! A big cat I saw!": "stories/adventures/v1/audio/family-edge-v1/67cc6cc9df73795cc024.mp3",
+      "A roar? In here? Was it far or near?": "stories/adventures/v1/audio/family-edge-v1/d144c1aee6d4b703fd84.mp3",
+      "Up by the shelf? No cat up here.": "stories/adventures/v1/audio/family-edge-v1/c407b2b1f6742e7b2d8d.mp3",
+      "Down by my feet? No cat down here.": "stories/adventures/v1/audio/family-edge-v1/6e0b10a8f9c5b48ef8f5.mp3",
+      "Shut it tight. No cat in sight.": "stories/adventures/v1/audio/family-edge-v1/783426f9038769a01e27.mp3",
+      "A big cat there. But all I hear...": "stories/adventures/v1/audio/family-edge-v1/4467e0f233cf156678d9.mp3",
+      "That roar! That roar! I heard it before!": "stories/adventures/v1/audio/family-edge-v1/f6bc924f93bce374d50f.mp3",
+      "Cat on the page, did you roar at me?": "stories/adventures/v1/audio/family-edge-v1/0234ab5b554db3dd3873.mp3",
+      "Dear little pal, what can it be?": "stories/adventures/v1/audio/family-edge-v1/cad567c9ee6d4cdc24c6.mp3",
+      "You do the roar. I'll read some more.": "stories/adventures/v1/audio/family-edge-v1/73725fe364f7ab9314c0.mp3"
+    },
+    "Sarah": {
+      "Roar.": "stories/adventures/v1/audio/family-edge-v1/87b715c53e11c5ee2325.mp3",
+      "Roar!": "stories/adventures/v1/audio/family-edge-v1/003cd81b8cb5e1c8434a.mp3",
+      "No paw! No fur! Just me and my GRRR!": "stories/adventures/v1/audio/family-edge-v1/41fb0e8f89c6e9d1f3e0.mp3"
+    }
+  }
+}

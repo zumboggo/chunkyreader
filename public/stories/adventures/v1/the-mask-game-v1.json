@@ -1,0 +1,132 @@
+{
+  "format": 2,
+  "id": "the-mask-game-v1",
+  "title": "The Mask Game",
+  "description": "A big old mask gives Sarah an idea at a Chengdu museum.",
+  "version": 1,
+  "cover": "stories/adventures/v1/the-mask-game-v1.webp",
+  "castLabel": "Anna & Sarah",
+  "profile": "growing-reader",
+  "sceneLayout": "full",
+  "intro": {
+    "kind": "still",
+    "src": "stories/adventures/v1/the-mask-game-v1.webp",
+    "alt": "A big old mask gives Sarah an idea at a Chengdu museum."
+  },
+  "notice": "A make-believe day in Chengdu with Anna and Sarah. Read and choose, or listen together.",
+  "focusWords": [
+    "mask",
+    "eye",
+    "ear",
+    "face",
+    "game"
+  ],
+  "script": "story 2\nscene set\nshow Anna happy left\nshow Sarah curious right\ncamera wide cut\nI: In a Chengdu museum, Anna spots a big old mask.\nAnna [happy]: Let us play! Stay still. No grin!\nSarah [curious]: I can try! Who will win?\nchoice pick1\noption opt0 \"Spy an eye.\" -> p1b0\noption opt1 \"Spy an ear.\" -> p1b1\nlabel p1b0\nreact Sarah point\nSarah [happy]: Eye to eye. No wink. No blink.\ngoto join1\nlabel p1b1\nreact Anna point\nAnna [happy]: Ear to ear. No grin in here.\ngoto join1\nlabel join1\nAnna [curious]: Hold that face. Stay in place.\nchoice pick2\noption opt0 \"Open wide.\" -> p2b0\noption opt1 \"Tip your head.\" -> p2b1\nlabel p2b0\nexpress Anna shocked\nAnna [happy]: Big round eyes! Can you make two?\ngoto join2\nlabel p2b1\nreact Anna nod\nAnna [happy]: Tip to one side. Can you do it, too?\ngoto join2\nlabel join2\nSarah [happy]: My nose! An itch! A tick. A twitch!\ncamera listener Anna cut\nAnna [curious]: Oh, I did grin! Did Sarah win?\ncamera wide cut\nchoice pick3\noption opt0 \"Look at the eyes.\" -> p3b0\noption opt1 \"Look at the grin.\" -> p3b1\nlabel p3b0\nreact Anna point\nAnna [curious]: I see that wink. I saw you blink!\ngoto join3\nlabel p3b1\nreact Sarah point\nSarah [curious]: My grin got out! Just one wee bit!\ngoto join3\nlabel join3\nSarah [laughing]: We both gave in. So who can win?\nAnna [laughing]: The mask! All day in one place. No one can beat that face!\nend",
+  "assets": {
+    "characters": {
+      "Anna": {
+        "name": "Anna",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#604332",
+            "shirt": "#efa8bd",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "long",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#b976a8"
+          }
+        }
+      },
+      "Sarah": {
+        "name": "Sarah",
+        "version": 1,
+        "provenance": "Family-inspired storybook character styling, guided by David’s supplied family watercolor; original animated illustration.",
+        "expressions": {},
+        "rig": {
+          "version": 2,
+          "preset": "cartoon-v1",
+          "style": "manga",
+          "finish": "polished",
+          "palette": {
+            "skin": "#f0c9ad",
+            "hair": "#73503a",
+            "shirt": "#b69cdb",
+            "trim": "#fff0dd"
+          },
+          "appearance": {
+            "age": "child",
+            "hair": "bob",
+            "outfit": "tunic",
+            "face": "child",
+            "eyes": "default",
+            "hairBow": "#d95855"
+          }
+        }
+      }
+    },
+    "backgrounds": {
+      "set": {
+        "src": "stories/adventures/v1/the-mask-game-v1.webp"
+      }
+    }
+  },
+  "quiz": [],
+  "sources": [],
+  "audio": {
+    "mask": "stories/adventures/v1/audio/family-edge-v1/944e2cf3871e4c71be52.mp3",
+    "eye": "stories/adventures/v1/audio/family-edge-v1/dfa84afc0f77ddf57ff6.mp3",
+    "ear": "stories/adventures/v1/audio/family-edge-v1/4c93ff626901b88bbe38.mp3",
+    "face": "stories/adventures/v1/audio/family-edge-v1/36203e3a37c3e6f6cd93.mp3",
+    "game": "stories/adventures/v1/audio/family-edge-v1/175fed0a32a3c53f7163.mp3",
+    "What next?": "stories/adventures/v1/audio/family-edge-v1/b3b2af1488449cc5d99d.mp3",
+    "In a Chengdu museum, Anna spots a big old mask.": "stories/adventures/v1/audio/family-edge-v1/775bdf31ff408c56dc6e.mp3",
+    "Let us play! Stay still. No grin!": "stories/adventures/v1/audio/family-edge-v1/2a3ab57786b76fed0c1b.mp3",
+    "I can try! Who will win?": "stories/adventures/v1/audio/family-edge-v1/6c1cbcf6d3513f10b726.mp3",
+    "Eye to eye. No wink. No blink.": "stories/adventures/v1/audio/family-edge-v1/2c29254521356a840769.mp3",
+    "Ear to ear. No grin in here.": "stories/adventures/v1/audio/family-edge-v1/a4eedecd4c8d36394d0c.mp3",
+    "Hold that face. Stay in place.": "stories/adventures/v1/audio/family-edge-v1/0d92b4e539c5d02b5779.mp3",
+    "Big round eyes! Can you make two?": "stories/adventures/v1/audio/family-edge-v1/9589171c7fd59f5f566d.mp3",
+    "Tip to one side. Can you do it, too?": "stories/adventures/v1/audio/family-edge-v1/1af90936f1290c18c800.mp3",
+    "My nose! An itch! A tick. A twitch!": "stories/adventures/v1/audio/family-edge-v1/a9ce9a4c788da130a949.mp3",
+    "Oh, I did grin! Did Sarah win?": "stories/adventures/v1/audio/family-edge-v1/8e57c3b9122dbcd969d9.mp3",
+    "I see that wink. I saw you blink!": "stories/adventures/v1/audio/family-edge-v1/6759658c21d072d46ea1.mp3",
+    "My grin got out! Just one wee bit!": "stories/adventures/v1/audio/family-edge-v1/f9851858dde6c8bf45cb.mp3",
+    "We both gave in. So who can win?": "stories/adventures/v1/audio/family-edge-v1/c1014c1f2c23cdd77dac.mp3",
+    "The mask! All day in one place. No one can beat that face!": "stories/adventures/v1/audio/family-edge-v1/f4d91cf53d27e6ab0fef.mp3",
+    "Spy an eye. Spy an ear.": "stories/adventures/v1/audio/family-edge-v1/b9f831ca3cfa0f6f83d2.mp3",
+    "Open wide. Tip your head.": "stories/adventures/v1/audio/family-edge-v1/2d6ccfb2689517364732.mp3",
+    "Look at the eyes. Look at the grin.": "stories/adventures/v1/audio/family-edge-v1/1931ba000614ff11ed50.mp3"
+  },
+  "dialogueAudio": {
+    "Anna": {
+      "Let us play! Stay still. No grin!": "stories/adventures/v1/audio/family-edge-v1/2a3ab57786b76fed0c1b.mp3",
+      "Ear to ear. No grin in here.": "stories/adventures/v1/audio/family-edge-v1/a4eedecd4c8d36394d0c.mp3",
+      "Hold that face. Stay in place.": "stories/adventures/v1/audio/family-edge-v1/0d92b4e539c5d02b5779.mp3",
+      "Big round eyes! Can you make two?": "stories/adventures/v1/audio/family-edge-v1/9589171c7fd59f5f566d.mp3",
+      "Tip to one side. Can you do it, too?": "stories/adventures/v1/audio/family-edge-v1/1af90936f1290c18c800.mp3",
+      "Oh, I did grin! Did Sarah win?": "stories/adventures/v1/audio/family-edge-v1/8e57c3b9122dbcd969d9.mp3",
+      "I see that wink. I saw you blink!": "stories/adventures/v1/audio/family-edge-v1/6759658c21d072d46ea1.mp3",
+      "The mask! All day in one place. No one can beat that face!": "stories/adventures/v1/audio/family-edge-v1/f4d91cf53d27e6ab0fef.mp3"
+    },
+    "Sarah": {
+      "I can try! Who will win?": "stories/adventures/v1/audio/family-edge-v1/6c1cbcf6d3513f10b726.mp3",
+      "Eye to eye. No wink. No blink.": "stories/adventures/v1/audio/family-edge-v1/2c29254521356a840769.mp3",
+      "My nose! An itch! A tick. A twitch!": "stories/adventures/v1/audio/family-edge-v1/a9ce9a4c788da130a949.mp3",
+      "My grin got out! Just one wee bit!": "stories/adventures/v1/audio/family-edge-v1/f9851858dde6c8bf45cb.mp3",
+      "We both gave in. So who can win?": "stories/adventures/v1/audio/family-edge-v1/c1014c1f2c23cdd77dac.mp3"
+    }
+  }
+}

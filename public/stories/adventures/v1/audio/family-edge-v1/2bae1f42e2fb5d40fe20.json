@@ -1,0 +1,66 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "In a Chengdu library, Anna has a book on her knee.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "In",
+      "offset": 1043330,
+      "duration": 1494580
+    },
+    {
+      "text": "a",
+      "offset": 2673750,
+      "duration": 543330
+    },
+    {
+      "text": "Chengdu",
+      "offset": 3353330,
+      "duration": 3804160
+    },
+    {
+      "text": "library",
+      "offset": 7293330,
+      "duration": 6657500
+    },
+    {
+      "text": "Anna",
+      "offset": 15717500,
+      "duration": 2445830
+    },
+    {
+      "text": "has",
+      "offset": 18298750,
+      "duration": 1902080
+    },
+    {
+      "text": "a",
+      "offset": 20337080,
+      "duration": 679160
+    },
+    {
+      "text": "book",
+      "offset": 21152080,
+      "duration": 2581660
+    },
+    {
+      "text": "on",
+      "offset": 23869580,
+      "duration": 1222910
+    },
+    {
+      "text": "her",
+      "offset": 25228330,
+      "duration": 1494580
+    },
+    {
+      "text": "knee",
+      "offset": 26858750,
+      "duration": 3940410
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Is your name Sarah, too?",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Is",
+      "offset": 1043330,
+      "duration": 1902080
+    },
+    {
+      "text": "your",
+      "offset": 3081660,
+      "duration": 1494580
+    },
+    {
+      "text": "name",
+      "offset": 4712080,
+      "duration": 3125000
+    },
+    {
+      "text": "Sarah",
+      "offset": 7972910,
+      "duration": 4619580
+    },
+    {
+      "text": "too",
+      "offset": 15445830,
+      "duration": 3804160
+    }
+  ]
+}

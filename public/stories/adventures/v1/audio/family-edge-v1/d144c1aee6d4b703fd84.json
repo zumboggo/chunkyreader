@@ -1,0 +1,56 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "A roar? In here? Was it far or near?",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "A",
+      "offset": 1043330,
+      "duration": 1087080
+    },
+    {
+      "text": "roar",
+      "offset": 2266250,
+      "duration": 4483750
+    },
+    {
+      "text": "In",
+      "offset": 16168330,
+      "duration": 2173750
+    },
+    {
+      "text": "here",
+      "offset": 18478330,
+      "duration": 4347910
+    },
+    {
+      "text": "Was",
+      "offset": 32201250,
+      "duration": 2445830
+    },
+    {
+      "text": "it",
+      "offset": 34782500,
+      "duration": 1494580
+    },
+    {
+      "text": "far",
+      "offset": 36412910,
+      "duration": 4347910
+    },
+    {
+      "text": "or",
+      "offset": 40896660,
+      "duration": 1494580
+    },
+    {
+      "text": "near",
+      "offset": 42527080,
+      "duration": 4212080
+    }
+  ]
+}

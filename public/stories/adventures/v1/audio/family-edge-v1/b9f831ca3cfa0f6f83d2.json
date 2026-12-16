@@ -1,0 +1,41 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "Spy an eye. Spy an ear.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Spy",
+      "offset": 1043330,
+      "duration": 3668330
+    },
+    {
+      "text": "an",
+      "offset": 4847910,
+      "duration": 1222910
+    },
+    {
+      "text": "eye",
+      "offset": 6206660,
+      "duration": 4212080
+    },
+    {
+      "text": "Spy",
+      "offset": 19837080,
+      "duration": 3668330
+    },
+    {
+      "text": "an",
+      "offset": 23641250,
+      "duration": 1087080
+    },
+    {
+      "text": "ear",
+      "offset": 24864160,
+      "duration": 4212080
+    }
+  ]
+}

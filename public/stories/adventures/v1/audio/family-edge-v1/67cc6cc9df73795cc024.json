@@ -1,0 +1,56 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "A paw! A jaw! A big cat I saw!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "A",
+      "offset": 1043330,
+      "duration": 1358750
+    },
+    {
+      "text": "paw",
+      "offset": 2537910,
+      "duration": 4619580
+    },
+    {
+      "text": "A",
+      "offset": 16576250,
+      "duration": 1494580
+    },
+    {
+      "text": "jaw",
+      "offset": 18206660,
+      "duration": 4891250
+    },
+    {
+      "text": "A",
+      "offset": 32472910,
+      "duration": 1358750
+    },
+    {
+      "text": "big",
+      "offset": 33967500,
+      "duration": 3804160
+    },
+    {
+      "text": "cat",
+      "offset": 37907500,
+      "duration": 3396660
+    },
+    {
+      "text": "I",
+      "offset": 41440410,
+      "duration": 1358750
+    },
+    {
+      "text": "saw",
+      "offset": 42934580,
+      "duration": 4619580
+    }
+  ]
+}

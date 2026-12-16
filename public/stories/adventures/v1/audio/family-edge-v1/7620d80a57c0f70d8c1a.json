@@ -1,0 +1,46 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Now I see a pal in pink!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Now",
+      "offset": 1043330,
+      "duration": 3532500
+    },
+    {
+      "text": "I",
+      "offset": 4712080,
+      "duration": 1358750
+    },
+    {
+      "text": "see",
+      "offset": 6206660,
+      "duration": 2853330
+    },
+    {
+      "text": "a",
+      "offset": 9195830,
+      "duration": 951250
+    },
+    {
+      "text": "pal",
+      "offset": 10282500,
+      "duration": 4076250
+    },
+    {
+      "text": "in",
+      "offset": 14494580,
+      "duration": 1902080
+    },
+    {
+      "text": "pink",
+      "offset": 16532500,
+      "duration": 5162910
+    }
+  ]
+}

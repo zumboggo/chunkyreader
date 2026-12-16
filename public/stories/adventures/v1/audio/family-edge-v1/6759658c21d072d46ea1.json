@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "I see that wink. I saw you blink!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "I",
+      "offset": 1043330,
+      "duration": 2037910
+    },
+    {
+      "text": "see",
+      "offset": 3217500,
+      "duration": 2989160
+    },
+    {
+      "text": "that",
+      "offset": 6342500,
+      "duration": 2853330
+    },
+    {
+      "text": "wink",
+      "offset": 9331660,
+      "duration": 5162910
+    },
+    {
+      "text": "I",
+      "offset": 23912910,
+      "duration": 1902080
+    },
+    {
+      "text": "saw",
+      "offset": 25951250,
+      "duration": 3532500
+    },
+    {
+      "text": "you",
+      "offset": 29619580,
+      "duration": 2173750
+    },
+    {
+      "text": "blink",
+      "offset": 31929160,
+      "duration": 5570830
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "I dip. You dip, too!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "I",
+      "offset": 1043330,
+      "duration": 1630410
+    },
+    {
+      "text": "dip",
+      "offset": 2809580,
+      "duration": 4347910
+    },
+    {
+      "text": "You",
+      "offset": 16576250,
+      "duration": 2717500
+    },
+    {
+      "text": "dip",
+      "offset": 19429160,
+      "duration": 3804160
+    },
+    {
+      "text": "too",
+      "offset": 25679160,
+      "duration": 4212080
+    }
+  ]
+}

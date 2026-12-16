@@ -1,0 +1,46 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Let us play! Stay still. No grin!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Let",
+      "offset": 1043330,
+      "duration": 2717500
+    },
+    {
+      "text": "us",
+      "offset": 3896660,
+      "duration": 2173750
+    },
+    {
+      "text": "play",
+      "offset": 6206660,
+      "duration": 4755410
+    },
+    {
+      "text": "Stay",
+      "offset": 20380410,
+      "duration": 4483750
+    },
+    {
+      "text": "still",
+      "offset": 25000000,
+      "duration": 5570830
+    },
+    {
+      "text": "No",
+      "offset": 39945830,
+      "duration": 3532500
+    },
+    {
+      "text": "grin",
+      "offset": 43614160,
+      "duration": 5434580
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Cat on the page, did you roar at me?",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Cat",
+      "offset": 1043330,
+      "duration": 2989160
+    },
+    {
+      "text": "on",
+      "offset": 4168330,
+      "duration": 1358750
+    },
+    {
+      "text": "the",
+      "offset": 5662910,
+      "duration": 951250
+    },
+    {
+      "text": "page",
+      "offset": 6750000,
+      "duration": 5027080
+    },
+    {
+      "text": "did",
+      "offset": 14766250,
+      "duration": 1766250
+    },
+    {
+      "text": "you",
+      "offset": 16668330,
+      "duration": 1902080
+    },
+    {
+      "text": "roar",
+      "offset": 18706660,
+      "duration": 3125000
+    },
+    {
+      "text": "at",
+      "offset": 21967500,
+      "duration": 1358750
+    },
+    {
+      "text": "me",
+      "offset": 23462080,
+      "duration": 2853330
+    }
+  ]
+}

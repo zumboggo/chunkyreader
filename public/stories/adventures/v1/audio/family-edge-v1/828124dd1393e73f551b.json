@@ -1,0 +1,51 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "I know that chin. I know that grin!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "I",
+      "offset": 1043330,
+      "duration": 1494580
+    },
+    {
+      "text": "know",
+      "offset": 2673750,
+      "duration": 3125000
+    },
+    {
+      "text": "that",
+      "offset": 5934580,
+      "duration": 2853330
+    },
+    {
+      "text": "chin",
+      "offset": 8923750,
+      "duration": 4755410
+    },
+    {
+      "text": "I",
+      "offset": 23097910,
+      "duration": 1494580
+    },
+    {
+      "text": "know",
+      "offset": 24728330,
+      "duration": 3532500
+    },
+    {
+      "text": "that",
+      "offset": 28396660,
+      "duration": 2853330
+    },
+    {
+      "text": "grin",
+      "offset": 31385830,
+      "duration": 5162910
+    }
+  ]
+}

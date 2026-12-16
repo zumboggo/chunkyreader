@@ -1,0 +1,76 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "The mask! All day in one place. No one can beat that face!",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "The",
+      "offset": 1043330,
+      "duration": 1766250
+    },
+    {
+      "text": "mask",
+      "offset": 2945830,
+      "duration": 6385830
+    },
+    {
+      "text": "All",
+      "offset": 18885830,
+      "duration": 3260830
+    },
+    {
+      "text": "day",
+      "offset": 22282500,
+      "duration": 3532500
+    },
+    {
+      "text": "in",
+      "offset": 25951250,
+      "duration": 2309580
+    },
+    {
+      "text": "one",
+      "offset": 28396660,
+      "duration": 2989160
+    },
+    {
+      "text": "place",
+      "offset": 31521660,
+      "duration": 5842500
+    },
+    {
+      "text": "No",
+      "offset": 46739160,
+      "duration": 2989160
+    },
+    {
+      "text": "one",
+      "offset": 49864160,
+      "duration": 2853330
+    },
+    {
+      "text": "can",
+      "offset": 52853330,
+      "duration": 2309580
+    },
+    {
+      "text": "beat",
+      "offset": 55298750,
+      "duration": 2717500
+    },
+    {
+      "text": "that",
+      "offset": 58152080,
+      "duration": 2717500
+    },
+    {
+      "text": "face",
+      "offset": 61005410,
+      "duration": 5706660
+    }
+  ]
+}

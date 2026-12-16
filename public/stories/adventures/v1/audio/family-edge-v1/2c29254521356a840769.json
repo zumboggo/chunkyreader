@@ -1,0 +1,46 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-AnaNeural",
+  "text": "Eye to eye. No wink. No blink.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "Eye",
+      "offset": 1043330,
+      "duration": 2037910
+    },
+    {
+      "text": "to",
+      "offset": 3217500,
+      "duration": 2173750
+    },
+    {
+      "text": "eye",
+      "offset": 5527080,
+      "duration": 3396660
+    },
+    {
+      "text": "No",
+      "offset": 18342500,
+      "duration": 3260830
+    },
+    {
+      "text": "wink",
+      "offset": 21739160,
+      "duration": 5027080
+    },
+    {
+      "text": "No",
+      "offset": 36141250,
+      "duration": 3396660
+    },
+    {
+      "text": "blink",
+      "offset": 39673750,
+      "duration": 5842500
+    }
+  ]
+}

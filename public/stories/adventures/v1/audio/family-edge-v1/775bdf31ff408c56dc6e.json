@@ -1,0 +1,61 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "In a Chengdu museum, Anna spots a big old mask.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "In",
+      "offset": 1043330,
+      "duration": 1494580
+    },
+    {
+      "text": "a",
+      "offset": 2673750,
+      "duration": 543330
+    },
+    {
+      "text": "Chengdu",
+      "offset": 3353330,
+      "duration": 3532500
+    },
+    {
+      "text": "museum",
+      "offset": 7021660,
+      "duration": 5978330
+    },
+    {
+      "text": "Anna",
+      "offset": 14630410,
+      "duration": 1902080
+    },
+    {
+      "text": "spots",
+      "offset": 16668330,
+      "duration": 3396660
+    },
+    {
+      "text": "a",
+      "offset": 20201250,
+      "duration": 543330
+    },
+    {
+      "text": "big",
+      "offset": 20880410,
+      "duration": 2445830
+    },
+    {
+      "text": "old",
+      "offset": 23462080,
+      "duration": 1630410
+    },
+    {
+      "text": "mask",
+      "offset": 25228330,
+      "duration": 5978330
+    }
+  ]
+}

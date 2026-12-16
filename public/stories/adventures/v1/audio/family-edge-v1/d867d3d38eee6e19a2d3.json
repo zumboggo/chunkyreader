@@ -1,0 +1,61 @@
+{
+  "provider": "Microsoft Edge",
+  "client": "edge-tts 7.3.1",
+  "voice": "en-US-JennyNeural",
+  "text": "At a park in Chengdu, Sarah looks in a pond.",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "costUSD": 0,
+  "words": [
+    {
+      "text": "At",
+      "offset": 1043330,
+      "duration": 1766250
+    },
+    {
+      "text": "a",
+      "offset": 2945830,
+      "duration": 543330
+    },
+    {
+      "text": "park",
+      "offset": 3625000,
+      "duration": 3125000
+    },
+    {
+      "text": "in",
+      "offset": 6885830,
+      "duration": 1087080
+    },
+    {
+      "text": "Chengdu",
+      "offset": 8108750,
+      "duration": 5706660
+    },
+    {
+      "text": "Sarah",
+      "offset": 16532500,
+      "duration": 3125000
+    },
+    {
+      "text": "looks",
+      "offset": 19793330,
+      "duration": 2717500
+    },
+    {
+      "text": "in",
+      "offset": 22646660,
+      "duration": 951250
+    },
+    {
+      "text": "a",
+      "offset": 23733750,
+      "duration": 543330
+    },
+    {
+      "text": "pond",
+      "offset": 24412910,
+      "duration": 5842500
+    }
+  ]
+}
